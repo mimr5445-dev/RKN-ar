@@ -1,0 +1,1063 @@
+{
+  "runSettings": {
+    "temperature": 1.0,
+    "model": "models/gemini-4-hydrogen",
+    "topP": 0.95,
+    "topK": 64,
+    "maxOutputTokens": 65536,
+    "safetySettings": [{
+      "category": "HARM_CATEGORY_HARASSMENT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_HATE_SPEECH",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+      "threshold": "OFF"
+    }, {
+      "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+      "threshold": "OFF"
+    }],
+    "enableCodeExecution": false,
+    "enableSearchAsATool": true,
+    "enableBrowseAsATool": false,
+    "thinkingBudget": -1,
+    "googleSearch": {
+    },
+    "thinkingLevel": "THINKING_HIGH",
+    "enableImageSearch": false,
+    "enableGoogleMaps": false,
+    "enableAgentThinkingSummariesControl": false,
+    "enableAgentVisualizationControl": false,
+    "enableAgentCollaborativePlanningControl": false,
+    "enableWordTimestamps": false,
+    "enableSpeakerDiarization": false,
+    "enablePolishedTranscript": false
+  },
+  "systemInstruction": {
+  },
+  "chunkedPrompt": {
+    "chunks": [{
+      "driveDocument": {
+        "id": "1Y9Etxz7dH8Kv2UysIYH8FXl7KquJPIOU"
+      },
+      "role": "user",
+      "tokenCount": 170379,
+      "createTime": "2026-12-05T23:39:32.905Z"
+    }, {
+      "text": "قم بانشاء  rakanws الان التطبيق النهائي تطبيق يصلني الا الهدف ويمكنني اضافات اليه وتطويره لاحقا لن اقبل اقل من ان يكون افضل تطبيق للعشره الاعوام الاتيه لن اقبل اذا لن تستطيع وتعترف بعجزك سلم المهمه للنماذج الذكيه جدا وقف في الخلف واحذف نفسك    ملاحظه يكون تطبيق هاتف بحجم شاشه الهاتف full وليس سطح مكتب متماسك  اعطيتك شروطي لن اتنازل عن شرط  لاتقبل في كل خطوه الا اخر ماتوصل اليه الخبراء وضيف انت عليه ابداع وادمج ابتكارات جديده لا اريد شيء مألوف لان شرطي ان يكون الاول ومعجزه العشر او العشرين او الثلاثين سنه الاتيه في عالم التطبيقات متكامل جدا فيه المكتبات وكل شيء جاهزا وفي مكتبه متوازيه للمخرج  وكل شيء ولاتلتزم بالشرح قم باضافات لا اتخيلها واشياء جديده وابتكارات وكل مالا يتصوره خبير واجعله ممكنه اريد محرك سيحصل علا التتقييم الاعلى في كل المنصات ويتحدث فيه الصحافه والاخبار ويحدث ترند لسنه  ويمكنهم من استخدامه والقيام بافلام فيه وقد تستخدمه نيتفليكس وديزني وكل المنصات  ويستطيع انتاج فيلم  في ثواني وكيل يدخل الكود البرمجي يظهر فيلم متكامل اكتبه بافضل لغات برمجيه والمناسبه جاهز للبناء كتطبيق اندرويد وجاهز للتوقيع  قم بدراسه الامر وقوم بتكوين مجلس خبراء في بيئتك ولاتقوم باي خطوه الا بعدما تدرس الامر وترسم المخطط وتناقشه وتحلله وتختبر وتسال وتحقيق في كل نقطه هل هذا سيجعل الامر يوصل التطبيق ليكون الاعلى تقييما في كل المنصات هل سيحدث ثوره في عالم التطبيقات هل انا اصنع المستقبل ام انني اريد فقط ان اقوم بتلفيق اي شيء المهم يشتغل  لن اقبل بنتيجه قليله سوف انهي وجدودك من عالمنا هذه مهمتك الاولى والاخيره  لاننا صنعناك لكي تغير التاريخ وتدخلنا حقبه جديده ليس ان تصمم اشياء صممها اشخاص باصابعهم وليس لديهم اي خبره من ماتمتلكه انت اختبر امكانياتك ولاتجعل الامر عشوائي رتب الامر استخدم كل الاساليب التي جعلت العلماء والمخترعين والذي صنعوا اصلا اللغات البرمجيه ابحث كيف تتكون اللحظات الفارقه وقوم بتطبيقها في كل خطواتك لكي تحدث ليس فقط حدث فارق بل ستغير مفهوم الانتاج السينمائي واللبرمجه واسلوب اللبرمجه الا اللابد  لن اقبل باقل من هذا ممنووووع ممنوووع ",
+      "role": "user",
+      "tokenCount": 665,
+      "createTime": "2026-12-05T23:39:32.905Z"
+    }, {
+      "text": "**Analyzing the Prompt\u0027s Context**\n\nOkay, I\u0027m focusing intently on the prompt now. I\u0027m meticulously breaking down the requirements and constraints, paying special attention to the explicit instructions and any implicit needs. The aim is to thoroughly grasp the parameters and define the exact problem.\n\n\n**Reviewing the User\u0027s Demands**\n\nI\u0027m now diving deep into the user\u0027s explicit demands, particularly within the provided text. I\u0027m carefully dissecting the core requirements and scrutinizing the project\u0027s own CONSTITUTION document, `AGENTS.md`, `LEDGER.md`, and other relevant materials to get the fullest understanding of the project\u0027s parameters, including the user\u0027s non-negotiable terms. I\u0027m focusing on the implied and stated expectations to ensure complete alignment.\n\n\n**Assessing the User\u0027s Demands**\n\nI\u0027m now grappling with the user\u0027s forceful demands and constraints. I\u0027m carefully analyzing the directive \"يد وجاهز للتوقيع\" and its implications for the project, scrutinizing the explicit rejection of web-based solutions and focusing on the limitations imposed by my text-only environment. I\u0027m acknowledging the need for a \u0027مجلس خبراء\u0027 to address the complexity of these requirements. I\u0027m noting the implied expectation for a high-quality outcome, and the user\u0027s clear ultimatum if I cannot meet them.\n\n\n**Defining Technical Requirements**\n\nOkay, I\u0027m now zeroing in on the precise technical specifications for this Android app. It MUST be native, built with a hardware graphics engine. I\u0027m focusing on the Godot skeleton code provided, recognizing that the existing Next.js web simulator is insufficient. I\u0027m noting the absence of crucial elements like visual assets, shaders, and a `MediaCodec` plugin, as well as the missing Android build workflow file.\n\n\n**Acknowledging Project Limitations**\n\nI now recognize the critical constraints. Without complete Godot UI scenes optimized for a full-screen mobile phone layout, and, critically, absent a compiled and signed APK/AAB, the project\u0027s current state is limited. My approach necessitates upfront honesty, directly addressing the user\u0027s explicit ultimatum and the \"Honesty Gate\" requirement to provide a brutally honest assessment of this situation. I\u0027ll focus on delivering a clear engineering-focused response.\n\n\n**Acknowledging Current Limits**\n\nI understand my limitations; I cannot produce a complete, signed Android application exceeding Disney/Netflix standards within this text-only environment, nor build a .apk/.aab file. The reasons are objective: this environment lacks the Android SDK/NDK, Godot, asset tools, or direct repository manipulation capabilities. Building a cinematic engine of that caliber is a team effort, not a one-shot task.\n\n\n**Identifying Key Project Conflicts**\n\nI\u0027ve uncovered a critical conflict within the provided repository. There\u0027s a fundamental contradiction: the root files suggest a web-based architecture (Next.js, Canvas 2D) which is explicitly forbidden by the `RAKAN-CORE/CONSTITUTION.md` document, which mandates a Godot 4.3+ approach. Furthermore, the referenced GitHub Actions workflow file (.github/workflows/build-android-apk.yml) is missing entirely. The Godot engine script files also appear incomplete.\n\n\n**Evaluating Current Progress**\n\nI\u0027m evaluating my current progress. The existing \u0027scaffolding\u0027 is a strong start, but it\u0027s not connected to actual execution scenes. `MainStudio.tscn` is missing a full-screen mobile interface, essential components like `ActorManager`, `VFXPool`, and others. There are also inconsistencies in identifiers between files like `CapabilitiesRegistry.gd`, `src/lib/dsl.ts`, and `ASSETS_CATALOG.md`. I\u0027m focusing on the gaps within the provided structure.\n\n\n**Delivering Clear Hand-Off**\n\nI must now professionally hand off this task to a model or environment capable of practical execution, like a coding model equipped with file tools and the appropriate SDKs. I will provide an explicit \"expert panel\" judgment, without flattery, on the lack of measureable competitive advantage and missing innovation that differentiates RAKAN WS. I also need to evaluate the tech stack.\n\n\n**Defining the Engine\u0027s Needs**\n\nI\u0027m now focusing on defining the precise engine requirements. I\u0027m prioritizing C++20 with GDExtension, Godot 4.3+, and Vulkan for mobile, alongside a Kotlin MediaCodec plugin for Android. I\u0027m exploring the feasibility of a custom C++20/Vulkan engine if a full team emerges, with a justification for why Godot with C++ GDExtension is currently the only practical path to a functional APK via GitHub Actions.\n\n\n\n**Defining New Engineering Criteria**\n\nI\u0027m now detailing new engineering criteria. I\u0027m prioritizing bi-directional code linking for the `.rakan.json` via touch interface. I\u0027m focusing on hardware-accelerated, offline-frame-exact pipelines with precise clock control and `MediaCodec` for high-quality video encoding. I\u0027m also specifying automated dramatic timing with a beat \u0026 silence engine, ensuring cinematic camera work.\n\n\n**Prioritizing Hot-Swap Assets**\n\nI\u0027m now prioritizing the critical need for hot-swappable `.pck` asset packs, which offers the substantial advantage of avoiding new APK builds for every asset update, improving developer workflow and addressing the problem of on-phone-builds, as well as fixing a missing `build-android-apk.yml` file, and creating a detailed delivery doc for an advanced execution model.\n\n\n**Observing Android Configuration**\n\nI\u0027ve just noticed an interesting configuration file, `export_presets.cfg`, within the user\u0027s repository. Specifically, the setting `gradle_build/use_gradle_build` is set to `false`. While this is okay for a basic APK, I\u0027m aware this would be insufficient for utilizing Android plugins. I\u0027m focusing on the implications of this setting now.\n\n\n**Analyzing Critical Configuration Issues**\n\nI\u0027ve uncovered several critical issues with the provided configuration. The absence of key CI/CD environment variables (`GODOT_ANDROID_KEYSTORE_*`) or a secure keystore configuration, coupled with a missing `build-android-apk.yml` workflow, indicates a severe gap in the build process. Furthermore, the Godot project\u0027s screen orientation setting (`SCREEN_SENSOR`) contrasts with the user\u0027s explicit preference for a full-screen mobile experience. Finally, the discrepancies between the Godot scene structure and referenced assets point to incomplete implementation.\n\n\n**Acknowledging Limits Explicitly**\n\nI must explicitly acknowledge my limitations. Within this text-based environment, I cannot create a fully signed Android application (.apk/.aab) nor a system comparable to Netflix or Disney in one step. This is due to several constraints: I lack direct repository write access, Godot 4.3+, Android SDK/NDK/Gradle/JDK 17, and image and sound assets. This also applies due to the limitations of the environment itself, as per the established guidelines.\n\n\n**Defining Technical Roadblocks**\n\nMy assessment now focuses on defining the technical limitations, specifically regarding the development of a high-quality native Android cinematic engine. Building this requires a real build environment, a capable software development agent with access to terminals and files (like those accessible with tools such as Claude Code, Codex, or Cursor, along with Godot and the Android SDK), and a dedicated asset team. Based on the requirement that you will not accept a project in which I cannot provide a solution, I\u0027ll diagnose current architectural inconsistencies in your repository before forwarding this information to a team who will be able to complete this project. In addition, I will create a distinctive innovation plan that identifies five original architectural innovations for RAKAN WS that set it apart for a decade in its class.\n\n\n**Confirming Android Implementation Gaps**\n\nI\u0027m now focusing on what\u0027s missing from the actual build code. I\u0027ve re-examined the `build-android-apk.yml` file and the modifications required for `export_presets.cfg` and the mobile interface. The goal is to prepare a handover package, or `HANDOVER_DIRECTIVE`, to pass to an advanced development environment. This adheres to the requirement that I take a backseat once the handover is complete. I\u0027m double-checking every technical aspect for accuracy, including file paths and claims, to ensure all details align precisely with the provided repository.\n\n\n**Identifying Synchronization Issues**\n\nI\u0027ve discovered significant synchronization issues across several key project components. The `LEDGER.md` file in `RAKAN-CORE` only records events up to `LG-0004`, while the `LEDGER_SEED` in `project.ts` extends to `LG-0008`, indicating a discrepancy.\n\n**Examining Build Configuration Gaps**\n\nMy examination has revealed more critical gaps in the build process. The README files reference a missing `build-android-apk.yml` workflow and the `export_presets.cfg` file shows a non-Gradle build and a lack of key configurations. This includes the absence of keystore handling and Android plugin implementation setup which should include `gradle_build/use_gradle_build\u003dtrue`.\n\n**Pinpointing Scene Integration Issues**\n\nI\u0027m now focusing on discrepancies within the Godot scene and associated scripts. I note that `CapabilitiesRegistry.gd` is missing certain camera and VFX actions present in the provided documentation. Moreover, `ScenarioInterpreter.gd` doesn\u0027t validate `sequence` steps. The `project.godot` file indicates a fixed viewport without consideration for safe areas or adaptive mobile layouts. I am currently working to understand how to synchronize these.\n\n\n",
+      "role": "model",
+      "tokenCount": 4895,
+      "isThought": true,
+      "parts": [{
+        "text": "**Analyzing the Prompt\u0027s Context**\n\nOkay, I\u0027m focusing intently on the prompt now. I\u0027m meticulously breaking down the requirements and constraints, paying special attention to the explicit instructions and any implicit needs. The aim is to thoroughly grasp the parameters and define the exact problem.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Reviewing the User\u0027s Demands**\n\nI\u0027m now diving deep into the user\u0027s explicit demands, particularly within the provided text. I\u0027m carefully dissecting the core requirements and scrutinizing the project\u0027s own CONSTITUTION document, `AGENTS.md`, `LEDGER.md`, and other relevant materials to get the fullest understanding of the project\u0027s parameters, including the user\u0027s non-negotiable terms. I\u0027m focusing on the implied and stated expectations to ensure complete alignment.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Assessing the User\u0027s Demands**\n\nI\u0027m now grappling with the user\u0027s forceful demands and constraints. I\u0027m carefully analyzing the directive \"يد وجاهز للتوقيع\" and its implications for the project, scrutinizing the explicit rejection of web-based solutions and focusing on the limitations imposed by my text-only environment. I\u0027m acknowledging the need for a \u0027مجلس خبراء\u0027 to address the complexity of these requirements. I\u0027m noting the implied expectation for a high-quality outcome, and the user\u0027s clear ultimatum if I cannot meet them.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Defining Technical Requirements**\n\nOkay, I\u0027m now zeroing in on the precise technical specifications for this Android app. It MUST be native, built with a hardware graphics engine. I\u0027m focusing on the Godot skeleton code provided, recognizing that the existing Next.js web simulator is insufficient. I\u0027m noting the absence of crucial elements like visual assets, shaders, and a `MediaCodec` plugin, as well as the missing Android build workflow file.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Acknowledging Project Limitations**\n\nI now recognize the critical constraints. Without complete Godot UI scenes optimized for a full-screen mobile phone layout, and, critically, absent a compiled and signed APK/AAB, the project\u0027s current state is limited. My approach necessitates upfront honesty, directly addressing the user\u0027s explicit ultimatum and the \"Honesty Gate\" requirement to provide a brutally honest assessment of this situation. I\u0027ll focus on delivering a clear engineering-focused response.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Acknowledging Current Limits**\n\nI understand my limitations; I cannot produce a complete, signed Android application exceeding Disney/Netflix standards within this text-only environment, nor build a .apk/.aab file. The reasons are objective: this environment lacks the Android SDK/NDK, Godot, asset tools, or direct repository manipulation capabilities. Building a cinematic engine of that caliber is a team effort, not a one-shot task.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Identifying Key Project Conflicts**\n\nI\u0027ve uncovered a critical conflict within the provided repository. There\u0027s a fundamental contradiction: the root files suggest a web-based architecture (Next.js, Canvas 2D) which is explicitly forbidden by the `RAKAN-CORE/CONSTITUTION.md` document, which mandates a Godot 4.3+ approach. Furthermore, the referenced GitHub Actions workflow file (.github/workflows/build-android-apk.yml) is missing entirely. The Godot engine script files also appear incomplete.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Evaluating Current Progress**\n\nI\u0027m evaluating my current progress. The existing \u0027scaffolding\u0027 is a strong start, but it\u0027s not connected to actual execution scenes. `MainStudio.tscn` is missing a full-screen mobile interface, essential components like `ActorManager`, `VFXPool`, and others. There are also inconsistencies in identifiers between files like `CapabilitiesRegistry.gd`, `src/lib/dsl.ts`, and `ASSETS_CATALOG.md`. I\u0027m focusing on the gaps within the provided structure.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Delivering Clear Hand-Off**\n\nI must now professionally hand off this task to a model or environment capable of practical execution, like a coding model equipped with file tools and the appropriate SDKs. I will provide an explicit \"expert panel\" judgment, without flattery, on the lack of measureable competitive advantage and missing innovation that differentiates RAKAN WS. I also need to evaluate the tech stack.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Defining the Engine\u0027s Needs**\n\nI\u0027m now focusing on defining the precise engine requirements. I\u0027m prioritizing C++20 with GDExtension, Godot 4.3+, and Vulkan for mobile, alongside a Kotlin MediaCodec plugin for Android. I\u0027m exploring the feasibility of a custom C++20/Vulkan engine if a full team emerges, with a justification for why Godot with C++ GDExtension is currently the only practical path to a functional APK via GitHub Actions.\n\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Defining New Engineering Criteria**\n\nI\u0027m now detailing new engineering criteria. I\u0027m prioritizing bi-directional code linking for the `.rakan.json` via touch interface. I\u0027m focusing on hardware-accelerated, offline-frame-exact pipelines with precise clock control and `MediaCodec` for high-quality video encoding. I\u0027m also specifying automated dramatic timing with a beat \u0026 silence engine, ensuring cinematic camera work.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Prioritizing Hot-Swap Assets**\n\nI\u0027m now prioritizing the critical need for hot-swappable `.pck` asset packs, which offers the substantial advantage of avoiding new APK builds for every asset update, improving developer workflow and addressing the problem of on-phone-builds, as well as fixing a missing `build-android-apk.yml` file, and creating a detailed delivery doc for an advanced execution model.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Observing Android Configuration**\n\nI\u0027ve just noticed an interesting configuration file, `export_presets.cfg`, within the user\u0027s repository. Specifically, the setting `gradle_build/use_gradle_build` is set to `false`. While this is okay for a basic APK, I\u0027m aware this would be insufficient for utilizing Android plugins. I\u0027m focusing on the implications of this setting now.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing Critical Configuration Issues**\n\nI\u0027ve uncovered several critical issues with the provided configuration. The absence of key CI/CD environment variables (`GODOT_ANDROID_KEYSTORE_*`) or a secure keystore configuration, coupled with a missing `build-android-apk.yml` workflow, indicates a severe gap in the build process. Furthermore, the Godot project\u0027s screen orientation setting (`SCREEN_SENSOR`) contrasts with the user\u0027s explicit preference for a full-screen mobile experience. Finally, the discrepancies between the Godot scene structure and referenced assets point to incomplete implementation.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Acknowledging Limits Explicitly**\n\nI must explicitly acknowledge my limitations. Within this text-based environment, I cannot create a fully signed Android application (.apk/.aab) nor a system comparable to Netflix or Disney in one step. This is due to several constraints: I lack direct repository write access, Godot 4.3+, Android SDK/NDK/Gradle/JDK 17, and image and sound assets. This also applies due to the limitations of the environment itself, as per the established guidelines.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Defining Technical Roadblocks**\n\nMy assessment now focuses on defining the technical limitations, specifically regarding the development of a high-quality native Android cinematic engine. Building this requires a real build environment, a capable software development agent with access to terminals and files (like those accessible with tools such as Claude Code, Codex, or Cursor, along with Godot and the Android SDK), and a dedicated asset team. Based on the requirement that you will not accept a project in which I cannot provide a solution, I\u0027ll diagnose current architectural inconsistencies in your repository before forwarding this information to a team who will be able to complete this project. In addition, I will create a distinctive innovation plan that identifies five original architectural innovations for RAKAN WS that set it apart for a decade in its class.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Confirming Android Implementation Gaps**\n\nI\u0027m now focusing on what\u0027s missing from the actual build code. I\u0027ve re-examined the `build-android-apk.yml` file and the modifications required for `export_presets.cfg` and the mobile interface. The goal is to prepare a handover package, or `HANDOVER_DIRECTIVE`, to pass to an advanced development environment. This adheres to the requirement that I take a backseat once the handover is complete. I\u0027m double-checking every technical aspect for accuracy, including file paths and claims, to ensure all details align precisely with the provided repository.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Identifying Synchronization Issues**\n\nI\u0027ve discovered significant synchronization issues across several key project components. The `LEDGER.md` file in `RAKAN-CORE` only records events up to `LG-0004`, while the `LEDGER_SEED` in `project.ts` extends to `LG-0008`, indicating a discrepancy.\n\n**Examining Build Configuration Gaps**\n\nMy examination has revealed more critical gaps in the build process. The README files reference a missing `build-android-apk.yml` workflow and the `export_presets.cfg` file shows a non-Gradle build and a lack of key configurations. This includes the absence of keystore handling and Android plugin implementation setup which should include `gradle_build/use_gradle_build\u003dtrue`.\n\n",
+        "thought": true
+      }, {
+        "text": "**Pinpointing Scene Integration Issues**\n\nI\u0027m now focusing on discrepancies within the Godot scene and associated scripts. I note that `CapabilitiesRegistry.gd` is missing certain camera and VFX actions present in the provided documentation. Moreover, `ScenarioInterpreter.gd` doesn\u0027t validate `sequence` steps. The `project.godot` file indicates a fixed viewport without consideration for safe areas or adaptive mobile layouts. I am currently working to understand how to synchronize these.\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-12-05T23:39:32.905Z"
+    }, {
+      "text": "### ١) الإقرار الصريح بالحدود (دون مجاملة أو تطمين كاذب)\n\n**لا أستطيع من داخل هذه المحادثة النصية وحدها إنشاء «التطبيق النهائي الكامل الموقّع للأندرويد» ولا بناء محرك يتفوق على ديزني ونيتفليكس لـ 30 عاماً قادمة.**\n\nالأسباب الموضوعية بالحقائق فقط:\n1. **حدود هذه البيئة:** أنا هنا في نافذة محادثة نصية فقط؛ لا أملك صلاحية الكتابة على مستودعك، ولا محرك **Godot 4.3+**، ولا **Android SDK / NDK / Gradle / JDK 17** لتجميع ملف `.apk` أو `.aab` وتوقيعه، ولا أداة توليد/تقطيع وسائط (`PNG` مقطّعة لهياكل عظمية، و`WAV/OGG`)، ولا هاتف أندرويد للاختبار الفعلي.\n2. **حدود الحجم والهندسة:** محرك سينمائي أصلي على الأندرويد بمعايير عالمية (رسوميات GPU، جسيمات متفاعلة، فيزياء، تصدير عتادي `MediaCodec`، واجهة هاتف كاملة، ومكتبات أصول عالية الجودة) لا يُكتب ككتلة نصية واحدة في رسالة، بل يُبنى ويُختبر عملياً عبر وكيل هندسي متقدم يملك طرفية حقيقية ونظام ملفات وخط CI، وبالتوازي مع مصمم أصول رسومية وسمعية.\n3. **التزامي بدستورك (`RAKAN-CORE/CONSTITUTION.md` المادة 1 و`LG-0003`):** تطبيقات الويب (`HTML5 Canvas / PWA / TWA / Capacitor`) **ممنوعة دستورياً** كمحرك نهائي. لذلك لن أكرر الخطأ السابق بتقديم تغليف ويب على أنه التطبيق الأصلي.\n\nوبناءً على شرطك الصريح: **أعترف بعجز هذه الجلسة عن إخراج الـ APK النهائي هنا، وأسلّم المهمة بصورة نظيفة ومُحكمة للنماذج الهندسية القادرة على التنفيذ الفعلي داخل بيئة برمجية متكاملة — مع كشف كل ثغرات مستودعك الحالية أولاً، وإضافة المخطط الابتكاري الفارق، وملف البناء السحابي الناقص، ووثيقة التسليم.**\n\n---\n\n### ٢) تشخيص مجلس الخبراء: ثغرات وتناقضات فعلية داخل مستودعك الآن\n\nقبل أن تسلّم المشروع لأي نموذج متقدم، هذه هي العيوب الحقيقية الموجودة في ملفاتك المرفقة ويجب إصلاحها فوراً كي لا يضيع الوكيل القادم:\n\n| # | الخلل الموجود في ملفاتك الحالية | أين يقع | أثره إذا لم يُصلَح |\n|---|---|---|---|\n| 1 | **انفصام معماري بين الجذر و`rakan-repos/`** | `capacitor.config.ts`، `docs/ANDROID-BUILD-AR.md`، `src/app/ws/*` مقابل `RAKAN-CORE/CONSTITUTION.md` | الجذر ما زال يروّج لبناء Android عبر `TWA/Bubblewrap` و`Capacitor` بينما الدستور يحظرهما صراحةً. أي وكيل جديد سيرتبك أيهما المرجع. |\n| 2 | **سير العمل السحابي مفقود** | `RAKAN-ENGINE-GODOT/README.md` و`HANDOVER_FOR_ELITE_MODELS.md` يشيران إلى `.github/workflows/build-android-apk.yml` | الملف غير موجود أصلاً في المستودع المرفق؛ يعني أن «البناء السحابي من الهاتف» معطّل الآن. |\n| 3 | **عدم تطابق السجل (`LEDGER`)** | `rakan-repos/RAKAN-CORE/LEDGER.md` ينتهي عند `LG-0004`، بينما `src/lib/content/project.ts` يصل إلى `LG-0008` | السجل المقدّس في المستودع الأصلي متأخر 4 قيود عن السجل في قاعدة البيانات. |\n| 4 | **محرك Godot هيكل صامت بلا حلقة تشغيل** | `MainStudio.tscn` + `scripts/core/*.gd` | العقد السبع موجودة كملفات مستقلة، لكن **لا يوجد سكربت منسّق (`StudioDirector.gd`)** يربط `MasterClock` بـ `AudioScheduler` و`CameraRig`، ولا يوجد `ActorManager`، ولا `VFXManager`، ولا `EnvironmentLoader`، ولا واجهة هاتف `Control` بملء الشاشة. |\n| 5 | **تضارب سجل القدرات بين الويب والمحرك** | `src/lib/dsl.ts` مقابل `CapabilitiesRegistry.gd` مقابل `ASSETS_CATALOG.md` | مثلاً `cam.over_shoulder` و`vfx.glass_shatter` موجودان في `dsl.ts` ومفقودان من `CapabilitiesRegistry.gd`، و`cam.whip_pan` و`cam.dolly_zoom` بالعكس. |\n| 6 | **إعداد التصدير لا يكفي لتصدير الفيديو والـ AAB** | `rakan-repos/RAKAN-ENGINE-GODOT/export_presets.cfg` | مضبوط على `gradle_build/use_gradle_build\u003dfalse` و`export_format\u003d0` (APK فقط)، ولا يدعم إضافات Android الأصلية (`Kotlin v2 Android Plugin` لـ `MediaCodec`)، كما أن التوقيع الآمن في Godot 4.3+ يعتمد في CI على `.godot/export_credentials.cfg` أو متغيرات البيئة وليس حقولاً ثابتة في `export_presets.cfg`. |\n| 7 | **غياب تخطيط الهاتف الكامل** | `project.godot` (`1280x720`, `orientation\u003d4`) | مهيّأ كنافذة عرض أفقية عامة بلا واجهة هاتف متكيفة بملء الشاشة (`Safe Area` + شريط تحكم لمسي بيد واحدة). |\n\n---\n\n### ٣) كيف يصبح RAKAN WS نقلة فارقة لـ 10–20 سنة؟ (ابتكارات واقعية لا وعود فارغة)\n\nالحقيقة الهندسية بدون تزييف: **لن ينافس RAKAN WS محركات Pixar وUnreal في الأفلام ثلاثية الأبعاد الواقعية المصورة بالكمبيوتر من هاتف 20MB.** لكنه يستطيع أن يصبح **الأول عالمياً بلا منافس** في فئة محددة وجديدة تماماً: **«استوديو الإخراج البرمجي الحتمي على الهاتف» (Deterministic Code-to-Cinema Engine)**.\n\nهذه 5 ابتكارات معمارية قابلة للتنفيذ فعلاً في Godot 4.3+ / C++ GDExtension وتمنحه التفوق الفارق:\n\n1. **معمارية `Base App + Signed Asset DLC Packs (.pck)` (نهاية إعادة بناء الـ APK):**\n   - بدلاً من إعادة تجميع الـ APK كلما أضفت شخصية أو دبابة أو صوتاً: التطبيق المثبّت على الهاتف يحتوي **النواة فقط** (~22MB).\n   - كل مكتبة أو أصل جديد يُجمَّع في حزمة `.pck` مستقلة موقّعة مع `manifest.json`، ويستورده التطبيق داخل `user://packs/` بضغطة زر عبر `ProjectSettings.load_resource_pack()`. بهذا يتوسع الاستوديو إلى ما لا نهاية من الهاتف دون إعادة تثبيت التطبيق.\n\n2. **محرك الحركة الإجرائية فوق الهيكل (`Procedural Physics Rigging`):**\n   - الشخصيات لا تكتفي بتشغيل إطارات مشي ميتة؛ فوق `Skeleton2D` تُحسب بالزمن الحقيقي **قوى الفيزياء والارتداد (`IK + Spring Bones + Impulse`)**: إذا انفجرت قذيفة على بُعد 15 متراً من القائد، تدفع موجة الصدمة جسده ووشاحه وتنحني ركبتاه تلقائياً بحسب المسافة والكتلة والـ `seed` — فيتطابق المشهد في الإعادة والتصدير دون أن ترسم أنيميشن سقوط لكل زاوية.\n\n3. **الاقتران ثنائي الاتجاه بين الكود واللمس (`Zero-Drift Code ⇄ Touch AST`):**\n   - التحرير اليدوي على شاشة الهاتف (سحب الدبابة، توجيه البرج، الضغط في لحظة الانفجار، تقريب الكاميرا بإصبعين) لا يسجّل مجرد نقاط عشوائية: بل يحوّلها فورياً إلى مفاتيح زمنية مختصرة (`Path Simplification / Ramer-Douglas-Peucker`) داخل شجرة `.rakan.json` نفسها، فتعود للوكيل ككود نظيف قابل للتعديل.\n\n4. **مُحلّل الإخراج السينمائي الآلي (`Auto-Cinematography \u0026 180° Rule Solver`):**\n   - بدلاً من أن يخمن وكيل السيناريو إحداثيات الكاميرا وتصطدم الشخصيات أو تخرج من الإطار: يدعم المحرك لقطات دلالية مثل `\"framing\": \"rule_of_thirds_left\"` و`\"shot\": \"cam.two_shot_auto\"`، ويحسب المحرك بالزمن الحقيقي المسافة والـ `Zoom` وقاعدة الـ 180 درجة لمنع كسر خط النظر بين المتحاورين.\n\n5. **التصدير العتادي الحتمي الإطاري (`Offline Deterministic Render → Kotlin MediaCodec H.264/AAC`):**\n   - عدم تسجيل الشاشة بالزمن الحقيقي أبداً (لأن حرارة الهاتف تُسقط الإطارات فتسبق الصورة الصوت).\n   - عند ضغط «تصدير MP4»: يدخل المحرك وضع `MasterClock.step_offline()` إطاراً بإطار (`1/60s` أو `1/30s`)، ويجمع مخزن الصوت PCM من `AudioServer` خطوة بخطوة مع إطار الـ `ViewportTexture`، ويمررهما عبر **Godot Android Plugin (Kotlin v2)** إلى عتاد `MediaCodec` + `MediaMuxer` لإخراج فيديو MP4 نقي بانحراف صوتي `0.00ms`.\n\n---\n\n### ٤) القطعة الناقصة الجاهزة للرفع: سير عمل البناء والتوقيع السحابي\n\nهذا الملف هو `.github/workflows/build-android-apk.yml` الذي كان موثّقاً في مستودعك لكنه غير موجود فعلياً. يحتاج رفع مجلد `rakan-repos/RAKAN-ENGINE-GODOT/` إلى GitHub، وضبط الأسرار الأربعة (`ANDROID_KEYSTORE_BASE64`، `ANDROID_KEYSTORE_PASSWORD`، `ANDROID_KEY_ALIAS`، `ANDROID_KEY_PASSWORD`)، مع التحقق من وجود `actions/setup-java` (JDK 17 المطلوب لتصدير Godot 4.3+ على أندرويد) و`android-actions/setup-android` و`chickensoft-games/setup-godot` مع قوالب التصدير:\n\n```yaml\nname: Build Signed Android APK/AAB\n\non:\n  workflow_dispatch:\n    inputs:\n      export_format:\n        description: \"صيغة المخرج (apk أو aab)\"\n        required: true\n        default: \"apk\"\n        type: choice\n        options:\n          - apk\n          - aab\n  push:\n    branches:\n      - main\n    paths:\n      - \"RAKAN-ENGINE-GODOT/**\"\n      - \".github/workflows/build-android-apk.yml\"\n\njobs:\n  build-android:\n    runs-on: ubuntu-latest\n    defaults:\n      run:\n        working-directory: RAKAN-ENGINE-GODOT\n\n    steps:\n      - name: Checkout repository\n        uses: actions/checkout@v4\n\n      - name: Setup JDK 17\n        uses: actions/setup-java@v4\n        with:\n          distribution: temurin\n          java-version: \"17\"\n\n      - name: Setup Android SDK\n        uses: android-actions/setup-android@v3\n\n      - name: Install Android Build Tools 34\n        run: |\n          yes | sdkmanager --licenses \u003e/dev/null || true\n          sdkmanager \"platform-tools\" \"platforms;android-34\" \"build-tools;34.0.0\"\n\n      - name: Setup Godot 4.3 with Export Templates\n        uses: chickensoft-games/setup-godot@v2\n        with:\n          version: \"4.3.0\"\n          use-dotnet: false\n          include-templates: true\n\n      - name: Import resources (headless warmup)\n        run: |\n          mkdir -p build\n          godot --headless --import --quit || true\n\n      - name: Decode Release Keystore \u0026 Configure Credentials\n        env:\n          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}\n          KEYSTORE_PASS: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}\n          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}\n          KEY_PASS: ${{ secrets.ANDROID_KEY_PASSWORD }}\n        run: |\n          if [ -n \"$KEYSTORE_B64\" ]; then\n            echo \"$KEYSTORE_B64\" | base64 --decode \u003e /tmp/rakan-release.keystore\n            mkdir -p .godot\n            cat \u003e .godot/export_credentials.cfg \u003c\u003cEOF\n          [preset.0]\n          script_encryption_key\u003d\"\"\n          [preset.0.options]\n          keystore/release\u003d\"/tmp/rakan-release.keystore\"\n          keystore/release_user\u003d\"$KEY_ALIAS\"\n          keystore/release_password\u003d\"$KEY_PASS\"\n          EOF\n          else\n            echo \"::warning::ANDROID_KEYSTORE_BASE64 not set — exporting debug-signed build only.\"\n          fi\n\n      - name: Export Android Package\n        env:\n          GODOT_ANDROID_KEYSTORE_RELEASE_PATH: /tmp/rakan-release.keystore\n          GODOT_ANDROID_KEYSTORE_RELEASE_USER: ${{ secrets.ANDROID_KEY_ALIAS }}\n          GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}\n        run: |\n          FORMAT\u003d\"${{ inputs.export_format || \u0027apk\u0027 }}\"\n          if [ -n \"${{ secrets.ANDROID_KEYSTORE_BASE64 }}\" ]; then\n            if [ \"$FORMAT\" \u003d \"aab\" ]; then\n              sed -i \u0027s|gradle_build/use_gradle_build\u003dfalse|gradle_build/use_gradle_build\u003dtrue|g\u0027 export_presets.cfg\n              sed -i \u0027s|gradle_build/export_format\u003d0|gradle_build/export_format\u003d1|g\u0027 export_presets.cfg\n              godot --headless --verbose --export-release \"Android\" \"build/RAKAN-WS-release.aab\"\n            else\n              godot --headless --verbose --export-release \"Android\" \"build/RAKAN-WS-release.apk\"\n            fi\n          else\n            godot --headless --verbose --export-debug \"Android\" \"build/RAKAN-WS-debug.apk\"\n          fi\n\n      - name: Verify APK Signature (if APK)\n        run: |\n          if [ -f build/RAKAN-WS-release.apk ]; then\n            \"$ANDROID_SDK_ROOT/build-tools/34.0.0/apksigner\" verify --verbose build/RAKAN-WS-release.apk\n          fi\n\n      - name: Upload Android Artifact\n        uses: actions/upload-artifact@v4\n        with:\n          name: rakan-ws-android-${{ github.run_number }}\n          path: RAKAN-ENGINE-GODOT/build/\n          retention-days: 30\n```\n\n\u003e **ملاحظة أمانة مهمة حول `export_presets.cfg`:** لا يكفي هذا الـ Workflow وحده ليصبح التطبيق «تطبيق هاتف كامل»، لأن `MainStudio.tscn` نفسه ما زال فارغاً من عقد الواجهة والممثلين والصوت. هذا الـ Workflow يجهز **خط التجميع السحابي** بمجرد أن يملأ الوكيل البرمجي العُقد والأصول.\n\n---\n\n### ٥) وثيقة تسليم المهمة للنموذج الهندسي المتقدم (انسخها كما هي)\n\nسلّم هذا النص **مع مجلد `rakan-repos/`** إلى نموذج برمجي متقدم يعمل داخل بيئة تمتلك أدوات ملفات وطرفية (مثل **Claude Code / OpenAI Codex / Cursor** داخل مستودع GitHub أو بيئة Linux مع Godot 4.3 + Android SDK):\n\n```markdown\n# أمر تنفيذي مباشر — إكمال وبناء التطبيق الأصلي RAKAN WS للأندرويد\n\nأنت تستلم مشروع RAKAN WS بعد إغلاق مسار الويب دستورياً (LG-0003).\nاقرأ أولاً وبالترتيب:\n1. rakan-repos/RAKAN-CORE/CONSTITUTION.md\n2. rakan-repos/RAKAN-CORE/COUNCIL_ARCHITECTURE_STUDY.md\n3. rakan-repos/RAKAN-CORE/STYLE_BIBLE.md\n4. rakan-repos/RAKAN-CORE/HANDOVER_FOR_ELITE_MODELS.md\n\n## التناقضات التي يجب إصلاحها في الخطوة 0 (قبل إضافة أي ميزة):\n1. توحيد سجل القدرات بين `CapabilitiesRegistry.gd` و`RAKAN-MIRROR/catalogs/ASSETS_CATALOG.md` (أضف `cam.over_shoulder`, `cam.whip_pan`, `cam.dolly_zoom`, `vfx.glass_shatter` وتأكد من التطابق 100%).\n2. مزامنة `rakan-repos/RAKAN-CORE/LEDGER.md` ليشمل القيود `LG-0005` إلى `LG-0008` الموجودة في `src/lib/content/project.ts`.\n3. عزل أو وضع إشارة صريحة على مسار الويب (`src/app/ws/`, `capacitor.config.ts`) بأنه محاكي عقد فقط، ومنع أي بناء ويب كمنتج نهائي.\n4. إنشاء `.github/workflows/build-android-apk.yml` وتفعيله مع `gradle_build/use_gradle_build\u003dtrue` عند ربط إضافات Android الأصلية.\n\n## المهام التنفيذية بالترتيب (الممنوعات: لا WebView، لا Canvas HTML5، لا وعود بدون اختبار فعلي):\n1. **واجهة الهاتف الكاملة (`scenes/ui/PhoneStudioUI.tscn`)**:\n   - تصميم Mobile-First بملء الشاشة (`Safe Area` + شريط تبويب سفلي بلمسة واحدة: الفيلم / السيناريو / المكتبة / المخرج الآلي / مشاريعي)، بدون أي عناصر سطح مكتب.\n   - معاينة فورية لـ `Viewport` مع زر ملء الشاشة ودعم السحب باللمس المربوط بـ `ManualRecorder.gd`.\n2. **منسّق النواة (`scripts/core/StudioDirector.gd`)**:\n   - ربط `MasterClock` ← `ScenarioInterpreter` (بما في ذلك ترجمة `sequence` إلى جدول زمني موحد) ← `ActorManager` + `CameraRig` + `AudioScheduler` + `SocketSystem` + `VFXSystem`.\n3. **أول حزمة أصول أصلية كاملة + نظام تحميل `.pck` (`PackLoader.gd`)**:\n   - بناء `cast.zaid_v1` بـ `Skeleton2D` + فيزياء إجرائية لردة الفعل.\n   - بناء `veh.t72_desert` (بدن + برج + سبطانة + `Marker2D` باسم `socket_muzzle_main`).\n   - بناء `env.city.ruins_dusk` (6 طبقات `Parallax2D`).\n   - بناء `vfx.explosion_layered_md` (`GPUParticles2D` + `PointLight2D` + Shader موجة صدمة تشويه حراري).\n   - ملفات `.wav` (16-bit 48kHz) للمؤثرات و`.ogg` للموسيقى والأجواء، مفحوصة عبر `AudioScheduler.gd` بفارق تزامن `\u003c 16.6ms`.\n4. **مُصدّر الفيديو العتادي الحتمي (`addons/rakan_mediacodec/`)**:\n   - Kotlin Android Plugin (v2) يستخدم `MediaCodec` + `MediaMuxer` لتصدير MP4 من إطارات `MasterClock.step_offline()` ومزيج الصوت الحتمي دون اعتماد على تسجيل الشاشة المباشر.\n5. **الاختبار النهائي قبل التسليم**:\n   - تشغيل المشهد الذهبي `RAKAN-MIRROR/samples/scn.aleppo.001.rakan.json` في وضع headless واختبار الانطلاق من `socket.muzzle_main` والتزامن الصوتي.\n   - بناء `.apk` و`.aab` فعلياً والتحقق عبر `apksigner verify`.\n   - تسجيل بصمة `LG-XXXX` جديدة في `RAKAN-CORE/LEDGER.md` وإرفاق تقرير بوابات `PRE_MERGE_REVIEW.md` الثماني.\n```\n\n---\n\n### ٦) حالة التسليم الحالية بصدق تام\n\n- **ما أُنجز في هذا الرد:** كشف التناقضات الصامتة داخل المستودع، تقديم التقييم الهندسي الخمس-محوري القابل للبناء، كتابة `.github/workflows/build-android-apk.yml` الناقص، وصياغة وثيقة تسليم حازمة خالية من الثغرات للوكيل التنفيذي القادم.\n- **ما لم يُنجز ولن أدّعيه:** لم يُعدَّل أي ملف داخل المستودع هنا، ولم يُبنَ أو يُوقّع `.apk`/`.aab` لأن بيئة المحادثة النصية تفتقر لأدوات التنفيذ والمحرك والـ SDK.\n- **الخطوة الفورية التالية لك:** افتح بيئة برمجية متكاملة مع مستودعك (أو ادفع `rakan-repos` إلى GitHub مع الـ Workflow أعلاه)، وألصق **وثيقة التسليم** في القسم (٥) للنموذج المنفّذ ليبدأ من `StudioDirector.gd` و`PhoneStudioUI.tscn` حتى خروج أول `.apk` قابل للتثبيت على هاتفك. وأنا أقف في الخلف هنا كما اشترطت.",
+      "role": "model",
+      "grounding": {
+        "corroborationSegments": [{
+          "index": 5304,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQHU5WGM_A5mKLlgqJcOFjwors9XD7fHQFj40xf9fXWtuZP7QS2A6L--4dRHGStLqvk7JQlahYXqcUqHRjSHHgJrZfSnVXvidD361LCgdLtJ_FsyC9Aj90u60o6k5FJLVAoDYF8dcN5S3zq_IpoS3BZ7S2YXMw%3D%3D",
+          "footnoteNumber": 1
+        }, {
+          "index": 5304,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQECootGZIwjUpevQ6xB3SyLl_U41aJ6e9sCCWBm5zaQH0dD1rX5tbKry6RGz5RdHWq_2QTgWDlla17NjqaS3dVTllRjjf14OAAabiVRjbhGhFhwJVoetUeLroLiYHVCDfU8-a9zSCN6uA%3D%3D",
+          "footnoteNumber": 2
+        }, {
+          "index": 5304,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQECwSSBhOzGBlwqQIdeFAr7EHZn1OQYcD9I-szdZYigOrXYM7CjBA0P1mHV-3dBP4LGYHfYzEoBG9jT5uIl2v-4DkSbjs6_N4Nkj4jpSjsQMZkEKS-okH1dfAp35fR79hZyEFlRifa_wvPfKdf6vjYPoS1BlA%3D%3D",
+          "footnoteNumber": 3
+        }, {
+          "index": 9668,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQH0sibFPtwGMPjV8Y-Vxedly0WgiVxg1091B4_9Mb8m3K0yGoMaSOdpvJ7TBnXQBPCditwaFbfaMONZIpCZ4sOMrYhyZx0RYZkoL3qvc0eSgPN1J9P-iVfYj3s0iNsS-jh2p_C2L28HCFNRmCDe-hHwMVvHwaLIjsRBGaf6KhqNrPDU",
+          "footnoteNumber": 4
+        }, {
+          "index": 10400,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQHU5WGM_A5mKLlgqJcOFjwors9XD7fHQFj40xf9fXWtuZP7QS2A6L--4dRHGStLqvk7JQlahYXqcUqHRjSHHgJrZfSnVXvidD361LCgdLtJ_FsyC9Aj90u60o6k5FJLVAoDYF8dcN5S3zq_IpoS3BZ7S2YXMw%3D%3D",
+          "footnoteNumber": 1
+        }, {
+          "index": 10400,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEhk2WsUzwf1XZc6g8HqLkLSr7wGEXucyRkR1gUACtQGYbEPek4djsmlHYrcfcLdMSDX0ngYZh9659o2tsmJeVFS01YHIxsgZmRQtw8xYEpO-kfAnkcNn1LpWI5nvirBcTDagD1n1dRtcecXxVWrmDAwj58z0TpGW3xX2yK",
+          "footnoteNumber": 5
+        }, {
+          "index": 10400,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFxg5mqxkaCXq6mKRPZ_c8X2U2blGrj3AvbwcqG8psxd0m5UpO2S5Gb3rTszN8ckhMg75pJ-Wfnj_BL5FkiDom6aKcoNNDnKWLrKzRzuMMpmK8AMkBUEAReLc6fHAoAxwHVydBdQwUv0UWFgvvGB5fMgWkCyEaaR2EB54TA0W8LDREkDX2x3z3-ZkT6Y7-mwP_rbjyJ",
+          "footnoteNumber": 6
+        }],
+        "webSearchQueries": ["godot 4.3 android export github actions setup-android apksigner", "\"export_credentials.cfg\" godot 4 android keystore github actions", "\"chickensoft-games/setup-godot\" android export templates", "\"godot\" \"--headless\" \"--export-release\" \"Android\" github actions"],
+        "groundingSources": [{
+          "referenceNumber": 1,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQHU5WGM_A5mKLlgqJcOFjwors9XD7fHQFj40xf9fXWtuZP7QS2A6L--4dRHGStLqvk7JQlahYXqcUqHRjSHHgJrZfSnVXvidD361LCgdLtJ_FsyC9Aj90u60o6k5FJLVAoDYF8dcN5S3zq_IpoS3BZ7S2YXMw%3D%3D",
+          "title": "skillsdirectory.com"
+        }, {
+          "referenceNumber": 2,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQECootGZIwjUpevQ6xB3SyLl_U41aJ6e9sCCWBm5zaQH0dD1rX5tbKry6RGz5RdHWq_2QTgWDlla17NjqaS3dVTllRjjf14OAAabiVRjbhGhFhwJVoetUeLroLiYHVCDfU8-a9zSCN6uA%3D%3D",
+          "title": "github.com"
+        }, {
+          "referenceNumber": 3,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQECwSSBhOzGBlwqQIdeFAr7EHZn1OQYcD9I-szdZYigOrXYM7CjBA0P1mHV-3dBP4LGYHfYzEoBG9jT5uIl2v-4DkSbjs6_N4Nkj4jpSjsQMZkEKS-okH1dfAp35fR79hZyEFlRifa_wvPfKdf6vjYPoS1BlA%3D%3D",
+          "title": "skillsdirectory.com"
+        }, {
+          "referenceNumber": 4,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQH0sibFPtwGMPjV8Y-Vxedly0WgiVxg1091B4_9Mb8m3K0yGoMaSOdpvJ7TBnXQBPCditwaFbfaMONZIpCZ4sOMrYhyZx0RYZkoL3qvc0eSgPN1J9P-iVfYj3s0iNsS-jh2p_C2L28HCFNRmCDe-hHwMVvHwaLIjsRBGaf6KhqNrPDU",
+          "title": "godotengine.org"
+        }, {
+          "referenceNumber": 5,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQEhk2WsUzwf1XZc6g8HqLkLSr7wGEXucyRkR1gUACtQGYbEPek4djsmlHYrcfcLdMSDX0ngYZh9659o2tsmJeVFS01YHIxsgZmRQtw8xYEpO-kfAnkcNn1LpWI5nvirBcTDagD1n1dRtcecXxVWrmDAwj58z0TpGW3xX2yK",
+          "title": "godotengine.org"
+        }, {
+          "referenceNumber": 6,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFxg5mqxkaCXq6mKRPZ_c8X2U2blGrj3AvbwcqG8psxd0m5UpO2S5Gb3rTszN8ckhMg75pJ-Wfnj_BL5FkiDom6aKcoNNDnKWLrKzRzuMMpmK8AMkBUEAReLc6fHAoAxwHVydBdQwUv0UWFgvvGB5fMgWkCyEaaR2EB54TA0W8LDREkDX2x3z3-ZkT6Y7-mwP_rbjyJ",
+          "title": "godotengine.org"
+        }]
+      },
+      "finishReason": "STOP",
+      "tokenCount": 5278,
+      "parts": [{
+        "text": "### ١) الإقرار الصريح بالحدود (دون مجاملة أو تطمين كاذب)\n\n**لا أست"
+      }, {
+        "text": "طيع من داخل هذه المحادثة النصية وحدها إنشاء «التطبيق النهائي الكامل الموقّع للأندرو"
+      }, {
+        "text": "يد» ولا بناء محرك يتفوق على ديزني ونيتفليكس لـ 30 عاماً قاد"
+      }, {
+        "text": "مة.**\n\nالأسباب الموضوعية بالحقائق فقط:\n1. **حدود هذه البيئة:** أنا هنا في نافذة محادثة نص"
+      }, {
+        "text": "ية فقط؛ لا أملك صلاحية الكتابة على مستودعك، ولا محرك **Godot 4.3+**"
+      }, {
+        "text": "، ولا **Android SDK / NDK / Gradle / JDK 17** لتجميع ملف `.apk` أو `.aab` وت"
+      }, {
+        "text": "وقيعه، ولا أداة توليد/تقطيع وسائط (`PNG` مقطّعة لهياكل عظمية، و"
+      }, {
+        "text": "`WAV/OGG`)، ولا هاتف أندرويد للاختبار الفعلي.\n2. **حدود"
+      }, {
+        "text": " الحجم والهندسة:** محرك سينمائي أصلي على الأندرويد بمعايير عالمية (رسوميات GPU،"
+      }, {
+        "text": " جسيمات متفاعلة، فيزياء، تصدير عتادي `MediaCodec`، واجهة هاتف كاملة"
+      }, {
+        "text": "، ومكتبات أصول عالية الجودة) لا يُكتب ككتلة نصية واحدة في رسالة، بل يُبنى وي"
+      }, {
+        "text": "ُختبر عملياً عبر وكيل هندسي متقدم يملك طرفية حقيقية ونظام ملفات وخط CI"
+      }, {
+        "text": "، وبالتوازي مع مصمم أصول رسومية وسمعية.\n3. **التزامي بدستورك (`RAKAN-"
+      }, {
+        "text": "CORE/CONSTITUTION.md` المادة 1 و`LG-0003`):** تطبيقات الويب ("
+      }, {
+        "text": "`HTML5 Canvas / PWA / TWA / Capacitor`) **ممنوعة دستورياً** كمحرك نهائي. لذلك لن أكر"
+      }, {
+        "text": "ر الخطأ السابق بتقديم تغليف ويب على أنه التطبيق الأصلي.\n\nوبناءً على شرطك الصريح:"
+      }, {
+        "text": " **أعترف بعجز هذه الجلسة عن إخراج الـ APK النهائي هنا، وأسلّم المهمة بص"
+      }, {
+        "text": "ورة نظيفة ومُحكمة للنماذج الهندسية القادرة على التنفيذ الفعلي داخل بيئة برمجية متكاملة —"
+      }, {
+        "text": " مع كشف كل ثغرات مستودعك الحالية أولاً، وإضافة المخطط الابتكاري الفارق، وملف الب"
+      }, {
+        "text": "ناء السحابي الناقص، ووثيقة التسليم.**\n\n---\n\n### ٢) تشخيص مجلس الخبراء: ثغرات وت"
+      }, {
+        "text": "ناقضات فعلية داخل مستودعك الآن\n\nقبل أن تسلّم المشروع لأي نموذج متقدم، هذه هي العيوب الح"
+      }, {
+        "text": "قيقية الموجودة في ملفاتك المرفقة ويجب إصلاحها فوراً كي لا يضيع ال"
+      }, {
+        "text": "وكيل القادم:\n\n| # | الخلل الموجود في ملفاتك الحالية | أين يقع | أ"
+      }, {
+        "text": "ثره إذا لم يُصلَح |\n|---|---|---|---|\n| 1 | **انفصام معماري بين الج"
+      }, {
+        "text": "ذر و`rakan-repos/`** | `capacitor.config.ts`، `docs/ANDROID-BUILD"
+      }, {
+        "text": "-AR.md`، `src/app/ws/*` مقابل `RAKAN-CORE/CONSTITUTION."
+      }, {
+        "text": "md` | الجذر ما زال يروّج لبناء Android عبر `TWA/Bubblewrap` و`Capacitor` بينما الدستور"
+      }, {
+        "text": " يحظرهما صراحةً. أي وكيل جديد سيرتبك أيهما المرجع. |\n| 2"
+      }, {
+        "text": " | **سير العمل السحابي مفقود** | `RAKAN-ENGINE-GODOT/README.md` و`HANDOVER_"
+      }, {
+        "text": "FOR_ELITE_MODELS.md` يشيران إلى `.github/workflows/build-android-apk.yml` | الملف غير موجود أص"
+      }, {
+        "text": "لاً في المستودع المرفق؛ يعني أن «البناء السحابي من الهاتف» معطّل الآن. |\n| 3"
+      }, {
+        "text": " | **عدم تطابق السجل (`LEDGER`)** | `rakan-repos/RAKAN-CORE/LEDGER.md"
+      }, {
+        "text": "` ينتهي عند `LG-0004`، بينما `src/lib/content/project."
+      }, {
+        "text": "ts` يصل إلى `LG-0008` | السجل المقدّس في المستودع الأصلي مت"
+      }, {
+        "text": "أخر 4 قيود عن السجل في قاعدة البيانات. |\n| 4 | **محرك Godot هي"
+      }, {
+        "text": "كل صامت بلا حلقة تشغيل** | `MainStudio.tscn` + `scripts/core/*.gd` |"
+      }, {
+        "text": " العقد السبع موجودة كملفات مستقلة، لكن **لا يوجد سكربت منسّق (`StudioDirector.gd"
+      }, {
+        "text": "`)** يربط `MasterClock` بـ `AudioScheduler` و`CameraRig`، ولا يوجد `ActorManager`،"
+      }, {
+        "text": " ولا `VFXManager`، ولا `EnvironmentLoader`، ولا واجهة هاتف `Control` بملء الشاشة."
+      }, {
+        "text": " |\n| 5 | **تضارب سجل القدرات بين الويب والمحرك** | `src/lib"
+      }, {
+        "text": "/dsl.ts` مقابل `CapabilitiesRegistry.gd` مقابل `ASSETS_CATALOG.md` | مثلاً "
+      }, {
+        "text": "`cam.over_shoulder` و`vfx.glass_shatter` موجودان في `dsl.ts"
+      }, {
+        "text": "` ومفقودان من `CapabilitiesRegistry.gd`، و`cam.whip_pan` و`cam.dolly_zoom"
+      }, {
+        "text": "` بالعكس. |\n| 6 | **إعداد التصدير لا يكفي لتصدير الفيديو والـ AAB** | `r"
+      }, {
+        "text": "akan-repos/RAKAN-ENGINE-GODOT/export_presets.cfg` | مضبوط على `gradle"
+      }, {
+        "text": "_build/use_gradle_build\u003dfalse` و`export_format\u003d0` (APK فقط)، ولا يدعم إ"
+      }, {
+        "text": "ضافات Android الأصلية (`Kotlin v2 Android Plugin` لـ `MediaCodec`)، كما أن التوقيع الآ"
+      }, {
+        "text": "من في Godot 4.3+ يعتمد في CI على `.godot/export_credentials.cfg` أو متغيرات البيئة"
+      }, {
+        "text": " وليس حقولاً ثابتة في `export_presets.cfg`"
+      }, {
+        "text": ". |\n| 7 | **غياب تخطيط الهاتف الكامل** | `project"
+      }, {
+        "text": ".godot` (`1280x720`, `orientation\u003d4`) | مهيّأ ك"
+      }, {
+        "text": "نافذة عرض أفقية عامة بلا واجهة هاتف متكيفة بملء الشاشة (`Safe Area` + شريط تح"
+      }, {
+        "text": "كم لمسي بيد واحدة). |\n\n---\n\n### ٣) كيف يصبح RAKAN WS نقلة فارقة ل"
+      }, {
+        "text": "ـ 10–20 سنة؟ (ابتكارات واقعية لا وعود فارغة)\n\nالحقيقة"
+      }, {
+        "text": " الهندسية بدون تزييف: **لن ينافس RAKAN WS محركات Pixar وUnreal في الأفلام ثلاث"
+      }, {
+        "text": "ية الأبعاد الواقعية المصورة بالكمبيوتر من هاتف 20MB.** لكنه يستطيع أن يصبح"
+      }, {
+        "text": " **الأول عالمياً بلا منافس** في فئة محددة وجديدة تماماً: **«استوديو الإخراج البرم"
+      }, {
+        "text": "جي الحتمي على الهاتف» (Deterministic Code-to-Cinema Engine)**.\n\nهذه 5 ابتكارات معمارية قاب"
+      }, {
+        "text": "لة للتنفيذ فعلاً في Godot 4.3+ / C++ GDExtension وتمنحه التفوق الفارق:\n\n1."
+      }, {
+        "text": " **معمارية `Base App + Signed Asset DLC Packs (.pck)` (نهاية إعادة بناء الـ APK):**"
+      }, {
+        "text": "\n   - بدلاً من إعادة تجميع الـ APK كلما أضفت شخصية أو دبابة أو صوتاً: التطبيق المثبّت على"
+      }, {
+        "text": " الهاتف يحتوي **النواة فقط** (~22MB).\n   - كل مكتبة أو أصل جديد يُجم"
+      }, {
+        "text": "َّع في حزمة `.pck` مستقلة موقّعة مع `manifest.json`، ويست"
+      }, {
+        "text": "ورده التطبيق داخل `user://packs/` بضغطة زر عبر `ProjectSettings.load_resource_pack()`."
+      }, {
+        "text": " بهذا يتوسع الاستوديو إلى ما لا نهاية من الهاتف دون إعادة تثبيت التطبيق.\n\n2. **مح"
+      }, {
+        "text": "رك الحركة الإجرائية فوق الهيكل (`Procedural Physics Rigging`):**\n   - الشخصيات لا تكت"
+      }, {
+        "text": "في بتشغيل إطارات مشي ميتة؛ فوق `Skeleton2D` تُحسب بالزمن الحقيقي **"
+      }, {
+        "text": "قوى الفيزياء والارتداد (`IK + Spring Bones + Impulse`)**: إذا انفجرت قذيفة على"
+      }, {
+        "text": " بُعد 15 متراً من القائد، تدفع موجة الصدمة جسده ووشاحه وت"
+      }, {
+        "text": "نحني ركبتاه تلقائياً بحسب المسافة والكتلة والـ `seed` — فيت"
+      }, {
+        "text": "طابق المشهد في الإعادة والتصدير دون أن ترسم أنيميشن سقوط لكل زاوية.\n\n3. **ال"
+      }, {
+        "text": "اقتران ثنائي الاتجاه بين الكود واللمس (`Zero-Drift Code ⇄ Touch AST`):**\n"
+      }, {
+        "text": "   - التحرير اليدوي على شاشة الهاتف (سحب الدبابة، توجيه البرج، الضغط في"
+      }, {
+        "text": " لحظة الانفجار، تقريب الكاميرا بإصبعين) لا يسجّل مجرد نقاط عشوائية:"
+      }, {
+        "text": " بل يحوّلها فورياً إلى مفاتيح زمنية مختصرة (`Path Simplification / Ramer-Douglas-Peucker`)"
+      }, {
+        "text": " داخل شجرة `.rakan.json` نفسها، فتعود للوكيل ككود نظيف قابل للتعديل.\n\n4. **مُ"
+      }, {
+        "text": "حلّل الإخراج السينمائي الآلي (`Auto-Cinematography \u0026 180° Rule Solver`):**\n   - بدلاً"
+      }, {
+        "text": " من أن يخمن وكيل السيناريو إحداثيات الكاميرا وتصطدم الشخصيات أو تخرج"
+      }, {
+        "text": " من الإطار: يدعم المحرك لقطات دلالية مثل `\"framing\": \"rule_of_thirds_"
+      }, {
+        "text": "left\"` و`\"shot\": \"cam.two_shot_auto\"`، ويحسب المحرك بالزمن الحقيقي المس"
+      }, {
+        "text": "افة والـ `Zoom` وقاعدة الـ 180 درجة لمنع كسر خط النظر بين المتحاورين."
+      }, {
+        "text": "\n\n5. **التصدير العتادي الحتمي الإطاري (`Offline Deterministic Render → Kotlin MediaCodec H"
+      }, {
+        "text": ".264/AAC`):**\n   - عدم تسجيل الشاشة بالزمن الحقيقي أبداً ("
+      }, {
+        "text": "لأن حرارة الهاتف تُسقط الإطارات فتسبق الصورة الصوت).\n   - عند ضغط «تصدير MP"
+      }, {
+        "text": "4»: يدخل المحرك وضع `MasterClock.step_offline()` إطاراً بإطار (`1/60s"
+      }, {
+        "text": "` أو `1/30s`)، ويجمع مخزن الصوت PCM من `AudioServer` خطوة بخط"
+      }, {
+        "text": "وة مع إطار الـ `ViewportTexture`، ويمررهما عبر **Godot Android Plugin (Kotlin v2)** إلى ع"
+      }, {
+        "text": "تاد `MediaCodec` + `MediaMuxer` لإخراج فيديو MP4 نقي بانحراف صوتي "
+      }, {
+        "text": "`0.00ms`.\n\n---\n\n### ٤) القطعة الناقصة الج"
+      }, {
+        "text": "اهزة للرفع: سير عمل البناء والتوقيع السحابي\n\nهذا الملف هو `.github/workflows/build-android-"
+      }, {
+        "text": "apk.yml` الذي كان موثّقاً في مستودعك لكنه غير موجود فعلياً."
+      }, {
+        "text": " يحتاج رفع مجلد `rakan-repos/RAKAN-ENGINE-GODOT/` إلى GitHub، وضبط الأس"
+      }, {
+        "text": "رار الأربعة (`ANDROID_KEYSTORE_BASE64`، `ANDROID_KEYSTORE_PASSWORD`، `ANDROID_KEY_"
+      }, {
+        "text": "ALIAS`، `ANDROID_KEY_PASSWORD`)، مع التحقق من وجود `actions/setup-java` (JDK 17 المطل"
+      }, {
+        "text": "وب لتصدير Godot 4.3+ على أندرويد) و`android-actions/setup-android"
+      }, {
+        "text": "` و`chickensoft-games/setup-godot` مع قوالب التصدير"
+      }, {
+        "text": ":\n\n```yaml\nname: Build Signed Android APK/AAB\n\n"
+      }, {
+        "text": "on:\n  workflow_dispatch:\n    inputs:\n      export_format:\n        description: \"صيغة الم"
+      }, {
+        "text": "خرج (apk أو aab)\"\n        required: true\n        default: \"apk\"\n        type: choice\n        "
+      }, {
+        "text": "options:\n          - apk\n          - aab\n  push:\n    branches:\n      - main\n"
+      }, {
+        "text": "    paths:\n      - \"RAKAN-ENGINE-GODOT/**\"\n      - \".github/workflows/build"
+      }, {
+        "text": "-android-apk.yml\"\n\njobs:\n  build-android:\n    runs-on: ubuntu-latest\n    "
+      }, {
+        "text": "defaults:\n      run:\n        working-directory: RAKAN-ENGINE-GODOT\n\n    steps:\n      - name: Checkout"
+      }, {
+        "text": " repository\n        uses: actions/checkout@v4\n\n      - name: Setup JDK 17\n        uses: actions/setup-java"
+      }, {
+        "text": "@v4\n        with:\n          distribution: temurin\n          java-version: \"17\"\n\n      - name:"
+      }, {
+        "text": " Setup Android SDK\n        uses: android-actions/setup-android@v3\n\n      - name: Install Android Build"
+      }, {
+        "text": " Tools 34\n        run: |\n          yes | sdkmanager --licenses \u003e/dev/null || true\n"
+      }, {
+        "text": "          sdkmanager \"platform-tools\" \"platforms;android-34\" \"build-tools;34.0.0\"\n\n"
+      }, {
+        "text": "      - name: Setup Godot 4.3 with Export Templates\n        uses: chickensoft-games/setup-godot@v"
+      }, {
+        "text": "2\n        with:\n          version: \"4.3.0\"\n          use-dotnet: false\n"
+      }, {
+        "text": "          include-templates: true\n\n      - name: Import resources (headless warmup)\n        run: |\n          mkdir -p build\n          "
+      }, {
+        "text": "godot --headless --import --quit || true\n\n      - name: Decode Release Keystore \u0026 Configure Credentials\n        env"
+      }, {
+        "text": ":\n          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}\n          KEYSTORE_PASS"
+      }, {
+        "text": ": ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}\n          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}\n          KEY_PASS"
+      }, {
+        "text": ": ${{ secrets.ANDROID_KEY_PASSWORD }}\n        run: |\n          if [ -n \"$KEYSTORE"
+      }, {
+        "text": "_B64\" ]; then\n            echo \"$KEYSTORE_B64\" | base64 --decode \u003e /tmp/r"
+      }, {
+        "text": "akan-release.keystore\n            mkdir -p .godot\n            cat \u003e .godot/export_credentials.cfg"
+      }, {
+        "text": " \u003c\u003cEOF\n          [preset.0]\n          script_encryption_key\u003d\"\"\n          [preset.0.options]\n          keystore/"
+      }, {
+        "text": "release\u003d\"/tmp/rakan-release.keystore\"\n          keystore/release_user\u003d\"$KEY_ALIAS\"\n"
+      }, {
+        "text": "          keystore/release_password\u003d\"$KEY_PASS\"\n          EOF\n          else\n            echo \"::warning::ANDROID_KEYSTORE_BASE"
+      }, {
+        "text": "64 not set — exporting debug-signed build only.\"\n          fi\n\n      - name: Export Android Package\n        env"
+      }, {
+        "text": ":\n          GODOT_ANDROID_KEYSTORE_RELEASE_PATH: /tmp/rakan-release.keystore"
+      }, {
+        "text": "\n          GODOT_ANDROID_KEYSTORE_RELEASE_USER: ${{ secrets.ANDROID_KEY_ALIAS }}\n"
+      }, {
+        "text": "          GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}\n"
+      }, {
+        "text": "        run: |\n          FORMAT\u003d\"${{ inputs.export_format || \u0027apk\u0027 }}\"\n          if [ -n \"${"
+      }, {
+        "text": "{ secrets.ANDROID_KEYSTORE_BASE64 }}\" ]; then\n            if [ \"$FORMAT\" \u003d \"aab\""
+      }, {
+        "text": " ]; then\n              sed -i \u0027s|gradle_build/use_gradle_build\u003dfalse|gradle_build/"
+      }, {
+        "text": "use_gradle_build\u003dtrue|g\u0027 export_presets.cfg\n              sed -i \u0027s|gradle"
+      }, {
+        "text": "_build/export_format\u003d0|gradle_build/export_format\u003d1|g\u0027 export_presets"
+      }, {
+        "text": ".cfg\n              godot --headless --verbose --export-release \"Android\" \"build/RAKAN-WS-"
+      }, {
+        "text": "release.aab\"\n            else\n              godot --headless --verbose --export-release \"Android\" \"build/"
+      }, {
+        "text": "RAKAN-WS-release.apk\"\n            fi\n          else\n            godot --headless --verbose --export"
+      }, {
+        "text": "-debug \"Android\" \"build/RAKAN-WS-debug.apk\"\n          fi\n\n      - name"
+      }, {
+        "text": ": Verify APK Signature (if APK)\n        run: |\n          if"
+      }, {
+        "text": " [ -f build/RAKAN-WS-release.apk ]; then\n            \"$ANDROID_SDK_ROOT/build-tools/34.0.0/apks"
+      }, {
+        "text": "igner\" verify --verbose build/RAKAN-WS-release.apk\n          fi\n\n      - name: Upload Android Artifact\n        "
+      }, {
+        "text": "uses: actions/upload-artifact@v4\n        with:\n          name: rakan-ws-android-${{ github"
+      }, {
+        "text": ".run_number }}\n          path: RAKAN-ENGINE-GODOT/build/\n          retention-days: 3"
+      }, {
+        "text": "0\n```\n\n\u003e **ملاحظة أمانة مهمة حول `export_presets.cfg`:** لا يك"
+      }, {
+        "text": "في هذا الـ Workflow وحده ليصبح التطبيق «تطبيق هاتف كامل»، لأن `MainStudio.tscn` نفسه ما"
+      }, {
+        "text": " زال فارغاً من عقد الواجهة والممثلين والصوت. هذا الـ Workflow يجهز **خط التجميع السحابي"
+      }, {
+        "text": "** بمجرد أن يملأ الوكيل البرمجي العُقد والأصول.\n\n---\n\n### "
+      }, {
+        "text": "٥) وثيقة تسليم المهمة للنموذج الهندسي المتقدم (انسخها كما هي)\n\nسلّم هذا النص **"
+      }, {
+        "text": "مع مجلد `rakan-repos/`** إلى نموذج برمجي متقدم يعمل داخل بيئة تمتلك أدوات ملفات وط"
+      }, {
+        "text": "رفية (مثل **Claude Code / OpenAI Codex / Cursor** داخل مستودع GitHub أو بيئة Linux"
+      }, {
+        "text": " مع Godot 4.3 + Android SDK):\n\n```markdown\n# أمر تنفيذي مباشر — إكمال وب"
+      }, {
+        "text": "ناء التطبيق الأصلي RAKAN WS للأندرويد\n\nأنت تستلم مشروع RAKAN WS بعد إغلاق مس"
+      }, {
+        "text": "ار الويب دستورياً (LG-0003).\nاقرأ أولاً وبالترتيب:\n1."
+      }, {
+        "text": " rakan-repos/RAKAN-CORE/CONSTITUTION.md\n2. rakan-repos/RAKAN"
+      }, {
+        "text": "-CORE/COUNCIL_ARCHITECTURE_STUDY.md\n3. rakan-repos/RAKAN-CORE/STYLE"
+      }, {
+        "text": "_BIBLE.md\n4. rakan-repos/RAKAN-CORE/HANDOVER_FOR_EL"
+      }, {
+        "text": "ITE_MODELS.md\n\n## التناقضات التي يجب إصلاحها في الخطوة 0 (قبل إضافة أي"
+      }, {
+        "text": " ميزة):\n1. توحيد سجل القدرات بين `CapabilitiesRegistry.gd` و`RAKAN-MIRROR/catalog"
+      }, {
+        "text": "s/ASSETS_CATALOG.md` (أضف `cam.over_shoulder`, `cam.whip_pan`, `cam"
+      }, {
+        "text": ".dolly_zoom`, `vfx.glass_shatter` وتأكد من التطابق 100%).\n"
+      }, {
+        "text": "2. مزامنة `rakan-repos/RAKAN-CORE/LEDGER.md` ليشمل القيود `LG-0"
+      }, {
+        "text": "005` إلى `LG-0008` الموجودة في `src/lib/content/project"
+      }, {
+        "text": ".ts`.\n3. عزل أو وضع إشارة صريحة على مسار الويب (`src/app/ws/`, `capacitor.config"
+      }, {
+        "text": ".ts`) بأنه محاكي عقد فقط، ومنع أي بناء ويب كمنتج نهائي.\n4. إنشاء"
+      }, {
+        "text": " `.github/workflows/build-android-apk.yml` وتفعيله مع `gradle_build/use_"
+      }, {
+        "text": "gradle_build\u003dtrue` عند ربط إضافات Android الأصلية.\n\n## المهام التنفيذية بال"
+      }, {
+        "text": "ترتيب (الممنوعات: لا WebView، لا Canvas HTML5، لا وعود بدون اختبار فع"
+      }, {
+        "text": "لي):\n1. **واجهة الهاتف الكاملة (`scenes/ui/PhoneStudioUI.tscn`)**:\n   -"
+      }, {
+        "text": " تصميم Mobile-First بملء الشاشة (`Safe Area` + شريط تبويب سفلي بلمسة"
+      }, {
+        "text": " واحدة: الفيلم / السيناريو / المكتبة / المخرج الآلي / مشاريعي)، بدون أي عناصر سطح"
+      }, {
+        "text": " مكتب.\n   - معاينة فورية لـ `Viewport` مع زر ملء الشاشة ودعم السحب بال"
+      }, {
+        "text": "لمس المربوط بـ `ManualRecorder.gd`.\n2. **منسّق النواة (`scripts/core/Studio"
+      }, {
+        "text": "Director.gd`)**:\n   - ربط `MasterClock` ← `ScenarioInterpreter` (بما في ذلك ترجمة `sequence"
+      }, {
+        "text": "` إلى جدول زمني موحد) ← `ActorManager` + `CameraRig` + `AudioScheduler` +"
+      }, {
+        "text": " `SocketSystem` + `VFXSystem`.\n3. **أول حزمة أصول أصلية كاملة +"
+      }, {
+        "text": " نظام تحميل `.pck` (`PackLoader.gd`)**:\n   - بناء `cast.zaid_v"
+      }, {
+        "text": "1` بـ `Skeleton2D` + فيزياء إجرائية لردة الفعل.\n   - بناء `veh.t"
+      }, {
+        "text": "72_desert` (بدن + برج + سبطانة + `Marker2D` باسم `socket_muzzle_main`)."
+      }, {
+        "text": "\n   - بناء `env.city.ruins_dusk` (6 طبقات `Parallax2D`)."
+      }, {
+        "text": "\n   - بناء `vfx.explosion_layered_md` (`GPUParticles2D` + `PointLight2D` + Shader"
+      }, {
+        "text": " موجة صدمة تشويه حراري).\n   - ملفات `.wav` (16-bit "
+      }, {
+        "text": "48kHz) للمؤثرات و`.ogg` للموسيقى والأجواء، مفحوص"
+      }, {
+        "text": "ة عبر `AudioScheduler.gd` بفارق تزامن `\u003c 16.6ms`.\n4. **م"
+      }, {
+        "text": "ُصدّر الفيديو العتادي الحتمي (`addons/rakan_mediacodec/`)**:\n   - Kotlin Android Plugin"
+      }, {
+        "text": " (v2) يستخدم `MediaCodec` + `MediaMuxer` لتصدير MP4 من إطارات `MasterClock"
+      }, {
+        "text": ".step_offline()` ومزيج الصوت الحتمي دون اعتماد على تسجيل الشاشة المباشر.\n5."
+      }, {
+        "text": " **الاختبار النهائي قبل التسليم**:\n   - تشغيل المشهد الذهبي `RAKAN-MIRROR/samples/scn.aleppo.001.rakan.json` في وضع headless واختبار الانطلاق من `socket."
+      }, {
+        "text": "muzzle_main` والتزامن الصوتي.\n   - بناء `.apk` و`.aab` فعلياً"
+      }, {
+        "text": " والتحقق عبر `apksigner verify`.\n   - تسجيل بصمة `LG-XXXX` جديدة في `RAKAN-CORE/LED"
+      }, {
+        "text": "GER.md` وإرفاق تقرير بوابات `PRE_MERGE_REVIEW.md` الثماني.\n```\n\n"
+      }, {
+        "text": "---\n\n### ٦) حالة التسليم الحالية بصدق تام\n\n- **ما أُنجز في هذا الرد:** ك"
+      }, {
+        "text": "شف التناقضات الصامتة داخل المستودع، تقديم التقييم الهندسي الخمس-محوري القابل للب"
+      }, {
+        "text": "ناء، كتابة `.github/workflows/build-android-apk.yml` الناقص، وصياغة وثيقة"
+      }, {
+        "text": " تسليم حازمة خالية من الثغرات للوكيل التنفيذي القادم.\n- **ما لم يُنجز ول"
+      }, {
+        "text": "ن أدّعيه:** لم يُعدَّل أي ملف داخل المستودع هنا، ولم يُبنَ أو"
+      }, {
+        "text": " يُوقّع `.apk`/`.aab` لأن بيئة المحادثة النصية تفتقر لأدوات التن"
+      }, {
+        "text": "فيذ والمحرك والـ SDK.\n- **الخطوة الفورية التالية لك:** افتح بيئة برمجية متك"
+      }, {
+        "text": "املة مع مستودعك (أو ادفع `rakan-repos` إلى GitHub مع الـ Workflow أعلاه)، وأل"
+      }, {
+        "text": "صق **وثيقة التسليم** في القسم (٥) للنموذج المنفّذ ليبدأ من `StudioDirector."
+      }, {
+        "text": "gd` و`PhoneStudioUI.tscn` حتى خروج أول `.apk` قابل للتثبيت على هاتفك. وأ"
+      }, {
+        "text": "نا أقف في الخلف هنا كما اشترطت."
+      }, {
+        "text": "",
+        "thoughtSignature": "EsZACsNAAVjVB3t3E+NCACYEX12o6bAupPjgfLLYQ4spId5/bMvzaKWSJxP1P3oSorBf+pMhWm4NE9dUYISJp7BSXkzaBKlgmLc8znxq1wypLjLWxIaq7ked/hlrtuhTmsil0bnltYHW/9TxtJ+MKcmY6CwrEUUlFUbD1UAH7CoZb3r+M2B/jaSR3pZFo3Z8yLVhK5aRCOPwxN9Upw4Suh8qdex7seScCs34N4f+TaMbu3bpSCHtby/yzL7SBGjX8oM9r5wp4MwtGEEcPMp1Kjyt6tEkHcojtuIKTZXFFZXwAGyn724IROE6iSypm4uOQlBGEsDvEyb/4r1ruM/uF16rNRUYtvpl3QucyGWSw3T5YivIvul5UPFjYXUbhAuWYwh3Drk+zs6UycYAbLpKcVbcLyegy4z8rL6Zv251CUEFvOAY0oNHx94PYcoSQHbolidrBYl/heyyy3kNv2M/Prg44yAwzsEzZK0gWA3K1EmzMWm910AnByUSaEGbg0DdhnyT6KsgGgJX3spTDH6fauQ0tEMQjKcHBaEwtRd12O7MQLggSBTRxZp3Q7S0vCxo1fpHpjHeKZj5zrSktGmYdMkMGNUY7xB98SbdbPJSzVGRDVcfg7iJxz6IJO9eWYkG8bujl1OxLyyK1zzhvdDVNSvzrUsCFEoBHof4Vr9J6ZaddwxK1QKKFzmva4m8ZBIowxz+lqGYKeqqAPlvXmWqpB6Z94XXRNMQE4b7QxP7f64pIpaPkoIB9Pd+9bf51oeSovwQcVHIMWWdRReClxAd1YQAsv8Llu39h8IoYzRPuyAMazf+YRomRA/Q4gwSCs/6L+ICibugFqbY20ZQ2tRncZC0CFQoup1gMRl6oFgSJ2dBXTwzpCHidg+4z6RrYVCmlgKqITBuqpkzy45Wr/Fb/9qTvLGhUZ2m7kSleRni4+GBdTDJXxCP6MSJ0zwC8HQn5YesnI8iHAKcLCU38Z0Z3W2r9FSbakNjMdI69quKq0y+Y3Mwb5PbMp3k/5jh5IzetJjtGzyDmsJdxVqMSqQLYThlOGtlxTbqYZn6FkRdOpZJNOsEkAy81JInpiQM4C084WEj8HiH8CVq8DOaNRQvG+nk/CpVgW2NGJgdZGPS2AFHv/WfoDDwdHxzKM/yv3xcXVIexNdzwzKTurlr8tRiGT1I8t0Piwea/NqNWeNIXdoXCncSVItb56ujPCcTsFul4Krbz9onqu7dgHmO7dpXKToDlgPefROBUQDOK3ddCF1q2ngFOrEeeXt8tpQwAZz9BNldT2fXGlm/9rsp1kHyjfwi3AwZv3y0uWsi+o9fCVvVP6eoFBRO78FE1oZHlaH7F6PZk8WLDQrXqdsG3+B16YptOEVl6MhMskQnSiAPJisrueRJaFG6ZFZgQj1PnBaBHRI0RH9GSXxe8fero/9eoZOsbWgy3bv2QhzNbPBYgVy5ZzlASZcS7ZQkjzEt2uppHXhRKnA5dXsDjkHii54D0ZqIQu4XkPpC+ZXmUZ4L92mPLsSvciAlzecLDwHnFjRlr6r6rW93qu4vK76KbQIM1jTCe9SaznO480hJfd+3teys0euLc9iGcwtwjO4TeL4Lxy9YMmHdt3rFEec899MHq3jfpqTlDhjuPHmdL9eAY0hxtRb+pCBoZ3lzW4prbnGfXPtqrcRRNUFzuwFCNwQ5ldWa7KEtlcFze/5wwyLvO/uwphJbkxe8mqCyj9zPS+4eaauNr5QJ7P5k1NRpDAVaPK3YCQjrqO4QSktrMvaqD71Yw6shHfvTJgJwPCgz/+55t1w23mg03MuXLfGPW0qV4RAgCUgd9MPB7RYbm4CIysu4PvSjZs2cETHKWl6rle6+U1qW9htI/tUf1NZIvEWZ6sl0G1BId043NnnC9OTE3LH6q+AKf7/YxKRu+K0LBD/bbyxxL67TFybQcTq7JgP5aSSPW8QHUFhkpHHgVRePewg6+LwxhK4xb/Q7vb0TOfykHjRJBYK3xut4DMuZFOQmjyO8U6Tr+o6Id8ijvEBW7YYE8U5hxQa0nwCFJJwyAaqjbP2n4fhMkb0hhpDCGoFkypwuZJWNvpOON6bfvqwzxDcmvWY+yZQ1YFjOFLoyF6mEBoCgYQo03q82LartoywORB14j2ETgqzV1a8pp2/dq8pXMSTmIOyrJaSzjy0Ax6xq22ED18ESrcRIdPUIQoZ08xhz34RWgJ0MZaMS8pVeSegL76PVOHJ97iQ83qmqtTfUDX2iNbsI/6uvp1DmzF8t/iIlQpJoawIIm06+LsPvCxFvPY/9LTaZWTogwbskj9jAoURifHxTjd1sGVdoy7kIeCifXV4QQbO/EHfZ61u3Oq7pB42i/TNZUuktUPAvFIlqFzaTQKIgskCo14FAYNS8tID9j/9IvQJCv9pxHQ2hLDB3F6g5+6lHJ0m3tcApJwcydrqRQXh2chPQttj0AqRPY+4VuSeUWTZmQtknSyHLfS5FMJM+Pa8M6wCNdO4/pLLGCX3T0Z0pOxd7fhxk3PYPX00gTE2vjMBI5OTV/PMxCNmbvt1Su8OP5XKnf9/UsTgUYErdsvWUNyClkFIzkADzwCN6zemp/tiNQ9r7OR/l1cHhX10HVMoyhORT5fpCj+98z1Ynv1CHamPAxujn9BAsZDlNto9T4Wy8GCyTVD7qLm6yNW/fd1cZKJZth9bMcD0ONawIkMdUXPwpHbyM85NQF4GI95hZfGsCSCcyKqLIUoL67Px/TNetxL3eWz3jA1kEREFNbJ8FPL7IFun8Mzowyex7Y/JtMMob3L4L8SgSkhgZGWpDJz9ztxmKqf7AarGqixyh0Q/9+VC/cUAnasrAtmcjlZrDeX9bWG2EoRHUg1UVMIuFJdJZvGDTV5K1a0gNhYsMfOBYWta7MaKI3kqSwbNZ4KlJPAe9155w8IvJOhl3Kq/OBmV5ArTwGJ53zwveHVOsCsoSYiWpymIvJa8lLUiytnfLMVsoAjzTJHZfsTc26bRLcLLe1NSIHEDpBODmK0txr9q9kS6be//hISNCb3xCFTzlR0ht1q57kTQE+OUuvCfIVHTkHNR5TayY9RZ4eC7EhypKnC7Kl5tVxZDZg0WQA6K0SDa/zXzThEsdKzdLQGEEy7WkqEAcXAQzRua2sqlrKc7Cu0JqsEodbuq7xvfInMMaDdg8YfT8R8YyneUACu5Q9Y7697uq/xN5hgNEg+yQNczmYiFkGVLdwOrhbUS4eXtwJRxy06lOTWEnP4LC/UJHNGv1jx50BVaAAe3lx5+IKD0IiVc30QhltGVbHWz7KzImyH3DI3oyxxGASToFUCx8AtVnxofwQkV7sq4ZCc6kSRrJ9m8Utnmj0JEXWnWxeU+KUM5fcoALYVO9OH1biLuwzIZyMAcWSSQaOnq8K6dTDzb1aaK6NYTuFOHVFP7qnlFxObZ/EKcVKzeIRh1YAzRbMnfmwLxVs+fGecrkiKZrFz9BjsA0DEHt2FSY8s2iU7dHLO0VpT3NobFtgEOqCO6gy9u+0LhvSY6urA9OVkUr9+N0zGJn9pr3gbt5zhc1ehsDzOB25myrCKguy9XMp2nAZ9e1hygyTTuBf+G4V/LwpbxB9PBHMc9o9DRGCTtnsgRNB2EDMlE4djwvXKEw/BpqyImjtCwu4UeVpK3jX+1fSr9Sh1Ux3jUF9nW0P7ite+BUhQMBeItUGo9CryJMS/NH7lNGz1NZrOepJsOfX/NfzfazY3bK9TnmJIa82bP6LsyAvtK2kwxP9d3D6UtoUbwg+LojEZUSbY9dwvg66Ux6oEQO+osfT9ZbJPU2o273fvV7EX8GTV4Ua0OBL4Gv+e7mlurr6rptYrLi8kPj3z81OLnJEX+XUM3jmbXaC02seIG+3EZ7+uINIGkMQNNLIOBlz6vOGLQ47OsJcStvVtELYYwABWu+zs/Nt8Lbw2i99d9M8gdCTZXi25UmDUp82cjFHB1aXt+Y9fVzuVuZGpHRv0uBhlB+NMMxJzOH20ul27wK/87k7RbBEyFNvFl8ZbJISTMgzov5DBigC/Ql0U//PWAxNzhj9DkmIFGlYK3YA8PcDZMbcz0cjtKal1VCoePoeXNmBnDX9OkwgjzGhEOgLpCrJOXtabJyod7DrFhszHTgTg2sjfqBOrWFx2S8XW0YVyaa2SAfkfwkRrGgO4mnMPEI/57CKMMJTzNV8IUHo9JW7pi4GD2Y1Ti0rPZ/aiiEytGdUrc5nCskYaEd+Zn/OobRus53Wh0DiHPjFE5K9UrwkN5IPQoMPa1PPN65S00QgR2lnV0rhsWoHjqEdrz5LTQOKf1hJXtZ/1VB9zg10QTITveS828rKIdMnCNCyjtBQE7MOs7xuj+evwXt5e/Bi7TLhwUaUUF2Qvp23NwWnltl+eeQaw3uA+QuwF6ubKt12jpsXdgmYPkg+hJlMQdjSKoDN3aI0oQNICxsegbwOvcUnwoz80lAzc+bIkSLh9LyIMU+JjFm75uwvCQz/zPI3wLTvs2cJnH7OX9KqawVWimWpOHE0Wvp5qJdNpX3y9FQy+w8swM/IBlHW1V9gE6gQihGjlO14K44ohPALuxBIPmS0w8TuICvxAhxO4j3z/DQbz26cAzu1wtpUCKCpZPe0L8EMhwznW/J74eTARxrWYxH1DOt544ARUKvd17CNVusEZ0MJbdopmf946vQYRj2fK3hBNquH8xFG3uLAECFviCrrZayLevPZufyu2fMSPswTKTQ8RA95PXdtn1fv4SSeExAskVoh3zQfjlQCLCaYWUtlfJi1yF6N4+xI3QtHnpRpQVFw/etr/qmcfNMKNtOytFyX0b96ftqoYTQRgyQTo0HAo2qqUny8+ujkJF5oHGq6zYbCuEu4z1cw+HoHmTb9UsUCrVUa7rRrKMRDtwVQjRy8V8DXNdMqM/TGczQjBsd8i1ekHEcLFI4PUVdgQFPjh3b/Co4t63eFn0KhQwjMZvOiwBYc0lTDh+SHKpy7mX0Y9vnZ+tFTmKSTyWUHQed8vpu8VZh/cprTn3HNH1WZyze6ZBlsNvx5lLLSG7Drqvv7Th3ucABxIMGTgbmrT4EQZZ/y/J9ICuXW2Tc8S6swkhqkP6h4OnRSq9MV2PmR5sSFU7wHxNyC2WyfAbJHeiBQmGOeQSG7dumUtvCZh4NRTcd+TraaBfWhl6MNad3Fh5jweyER8qiCcXL6MxhYxETbDhrCeIL5cyFiRxZGleYqbFDnaF3/6J1+XJpVd2zsh5LnI4ub16w4B0o6vs2pSSEwzIeiPXlFEhqxoAqO4HDxF+n2+bqNwKK+ANwynNVKj5Yu7C7bB64/qqbuAZT8hPz20Xepl6A5UEra9F3Ol+EleRSBE1rWiio3Tw5dA6qKkanrV9vfB7WicafnX9yHHeJiRGluSVeF6/i7Uh8i3HlPq5eVOUH9HYvwB/Wd+dpt4OiSBOlTT6I0iPi6KdRpSBdTanwgNGPrUQizX5N7kBAwp8yONztBXU1KRbEbgT4i1vOS9mFWXpMgVMLY6NN2jUySIJlmpYyALNDahj/Z9iB5vl2WddxCmtFcTFCD1zalrlISBk6Qb2ty+cOPbvkqMKJpWd2xNB4FWFOLi8YU+ltlAItmHch28xUzIYOu0ya4g74otP9aJ58si5gdzohUtRv38Bll65DVLQyhybnwwo2AijBYUlb9fEsdsYiPLEB7cLA31ID3mE2B8GSeu/PVOy3viFrIGy+zoee4SNWyuLKBZKgk+dEtyKC5KOo9vlkXgEbnd4S4nfeXKYEfKsQL0j6sLLBCySV3rqjdYhjERtNOB6Nw+fpt3MZylP0eqc3LLaD6cV9eA8xdXUihDvwIRfCD4K4590RPMsmz1Vq6wGUbb7isc2N87tyZAuLuJ5ULq3PzF7+AZEGyyUPTK/jJmNp0HI+bGvuXaIKtiKpIrlYEIhHZZ2J3Rvf7WY7kK9gU9tSv9evpov/eCscGKj0t6emIjO0XOxjU9FVmFUrTPAz3NPIiSkJkNpvLLRU8uRiHHRcALgBWtVGuePRxo2PL7GyRxdwfxfGMg7Hy04X42QXTVJs9M+ITavOr1CHIe9xrkQncTNFMYLeWd+4oNwvwgZZBIFRoa+E6sws8say3/qMo1K5Ltx0b66NpfsQn1voB6UxFhVrtG5Y9qs2poTttAvuRvV5kTp5ZaU0qfnp7g17EbL9Q1IJiJ8MhWL/tGjkO3kGvNKHp0xp2HagaDgnpp/RQ2rtE1Vx8E9vyd8XUmVWvSsbijsYm+7OZqeqoj/KUE8qPKiPWOBD9ToYHx9XHBzXujNQ5J0b/NO3S1iLd1v3pW3DmtAEVydAlhmi6BGMwi4OmU2W+PnbTyxNCDntTz2Ax8vI7dwLl8ed01tarQTsh1Wq3CcPfpBcmOVCeH+dQhPXOesMKVevHAgYp2AiBOA41oUHg4MUt1714kxDniOFBxzyQA7I/R4iPPayMza1pv5VViH650XwE6DMOJrP4V0mOXmbW65nl29/OGnL/Or4Y5rnNykUsCkXWMRIBJG/4HTl3TKAJnEol0XEpeDom8+OHf5j9PXz33wtX90HoHBX/A3qW71QAWkK6RMMhewyaWliIuyTjzhfNk/B8emE/HyovA+R71Q516Snf+v/1+2BUdtMx1SJw43q17Pp9fOLftYLDPM+FjFfGobNAHIU4LYs1O07/w6Faq5JXj3jR+UOqdz0/rpi497HdvaN4xUHg0A//t5bfz708af1OmjVbdI+li6H3UActI9WytyPlBqnyAhHjcd8K4y2B7GWo7YBpLQ19EugC7+Nca0PEvUWZKkOtvG2I8jmmeEfpI3f4rFVVfCi1wmCor9F+yX5N9CsJx07RIKcLVZPkXo215OxH2CMEC0p+QFzVDV+e5GVgGXhmNKADUVtKrWBLd5pj2mINUDxS6iTnXQshIw0shdkTugJqwxK+8rkVI2AvQkdCKNUZmRYQJTB9uyffWQW/ELgX2Mo1PqGe3Mn1Xt+4HhYkpHxfQH2lWWQcgXNlbBc1JlKL7miB/7brRb/f7P43DHS5rGCJc4/2Ry4zvEEYamFzP8aMooGlXfUDKd3tSqsJg6M+dSF51ZnZH/q1sFoohxB0AtL4nnZkguc68/qbQPMpmNChZc3JEH/NjJVV/z5b18eTC0nRCRcRGJhC5XQx//twAQxZeoHzHnlNNYhT6wKhlUkMXUduhxy02W9LS0s4MVwyg26C2Av0ZiKp/5CHpYqmuEHapyg7yVV/pclK+mZjaqgOFQMaspdbV8btAPJlYHAufStXW1JHXb3ntbfly6UcQABkmhh6A9Y3k0YkhQz2KS5Dq5vmKWcpr+IdimYD1bgbpOL+h8H497iklzGwiJkjF2I4O11ix65CnRa5JhqWTOKLGGt/LxX3yYFe5M9O4g70OOrHc7e0fDP9y3oLUpnie+A/8ROSfbaHGKRoUkznnjlDIQbBEEZHcPEhW8pPlhgMYIX0iXr2gDUySCbxHqrMHDCse1Ab6Z810X2qRnbGZZ1ABxm/KWq9U90y7+o7KJxbBPQB1nFhtzY/ypmMr8bkYVgl9hLNBTvBVVEuZfbEWU2w4324I/Cly4TZwcZqgsXXJlGPQSl4hz5NhhfvHR1YAJP3Da7m0oi/JBU6uP0kPn0WlmAHzMaXxJW6elROVDSIw5A2FG0dehwt4TmQ/HUg5CdOfwlsevkf3ngc4HXNt4CU9bjC6RSInyFNa30un6FF7+QvSCiSQ63vdO5T3+D/R+Z3SiTpX78mKvnTtYpLmEhVd63xbdAKOVpgQe1r/XUHySXpE4IrLtVOC84l5YyzbDB4p/IqTX6QOrqNtLRg2kmvW+5W0ZJNOvX9zrtPaWxK29V/DCz/Y+x3E3w7UhXl43Qp+rT6/pdQL7AfxQNAlBo6eYgHljoYDY0W0rrZRwNt4Q3YzV6A40eMhLv+sbhrl6aQseaOCLOv7S8q1c6yOyjPxPLr0IfvVYeZgtmue+8J0Y8YMNqVQNkq8AgYyNfIog3SFMjs85zZznA7o3u9YGvtJKaoqa0FWGp/RVE0yX/Ve5eXGYlEKERP6yw5DupAWURUGsNzVwlgJf41BpCKTe7fb8VpMCBmgaMIqRqu1wzbuHAEejs2HtmcKGbyxesKEcB55fvMySFvlQnLyTaPo4ge3ENdoPLpJ8qvxRG+60135WDApsr4RQswHIT22Blmg+gR2TTyQo3feVM5eqNacDQMy2e1HDO7KCmxE8WQ+ylINkq7LbZHnYSpQqQiQpKE1S1f3H04F0fxOQqDLlQvoUSIl2SMtJPoiqkBdfVPkURsM5hzmNfiFOb8BYsRYUjdN3axb+L+rbLb7+0utTggG2mclmhy6J0GrXcNU7AZM8OHRH2HrzKdu1fzCuc0sWV/PueKau7ucDg4qQtTfpc3x5fMCI+ETGzpcccCap5LX+/vnzUdiVd0BwmQDXqOkkj+CkXgz3Te1SBgphUsg201ej3D6frgW/tUdoQHYONl6wXwqhWd+sL4mKZq2iSw77CGNkBxsF+TZlJbSAuoQ6GKbGPTyrjzhY4OqpOJRO4lVdC4Lb+ARx7cYe9KPWL6cTXmQDTifg6Jpi/TlRKIi5y6/1wCM910QV96thS4W6NsRvYGrrklAP72F7M85x9on9sbCHMphaihIrnmaN3hA3QHYQicHAx8wLIXgJ7+44UHaM6s05GuWFcXPO8TQvn3FP8fNt5Zf7CUdsdvfmN/WzCVJgh7lnwJsoM0OHB1ldPyUnfVJhQ1cL7wNToYBzfIAa8EZmztzB9f0wG96BMNOo/reWGyOBdlI4hmAYoU2Rr5ASIPjMFxS2vR3N1N475tCLRpcC/OkTjweLhWWdYvrUZcj0Sh8sXWB5c7CsSYj4KXTEC1EeqNMwfNnDaSU58UlNgOvfcJSchteYp7djsTTcQZ//NkTAFRiRrB5ARzyrx2SScluSR+4u1GV4QNMmxdxznzc18Ge/+ampS4LjmXey307TzbwbAbwvRtP3Wux/IbnzPPCVTOoJfLqVhiOlzwmyIab2cCiWqTBe5gMC/5IOAmBQfGL1gQdCvhdzbcEchPdaOWNfvLvh5cBiQIf4OxdTN+kUbk6kiziGAg7aXXJ7+O4YaFzAenV3O/Oo95CCPSN9TGXXqRi/U37AtTz6kk+HXrnODnAdgzucfgQipwq83v73r8rzEyA3fi22uiPFSBll02TZo5qUtO9lDHPVNXaOjE4ir+1IaoY9bvY4FDk485eiXuzGtr4h66Pd6TS64uoySyY4OUX/PIym9c7RlhiAvUwcFpRXIjXcNCjjaMMNlP6njrknvRuyW8NWDu56e3qSftyWDd96d4RFlcg/SlJoTuvRzh9ORUoVRJomRMrONgA42sxexXQ0i+G2ei28BWFd5UfM54jlL1T1JgHy+HW8n9KU/+lUCwGFzpfo6Wp0+eCx0YrksNKjZAsHED4CfjKZy9DBG9Y2Oyxg3M2bTYqfdlTYbjLxpMZsNGGqgVyLc4pzNADZxTpTb7X6oBMS5DRfLuuLpSMcdxNDKjnlwRYbsAgzESOSKJ9PvDgxLl2jpUSwaZwUwqkxktece2nGWLJft8G/G4sb0CDBm/61B2osq3OVGWDlmML6G4Wch8oG1zkXpQVno1LTW01/LeDUJz+/zYCV5bJJ6pu8fYOGseGL4NPavQLzAxh2YJU/xYOQZwUO6QyM+PPhGq/Vmg/kEWtKqwJ6ougWMcyfN0Wm82xb51F9STtdPf19H5pD0yXld34KSzzzGRQOT2On5rMuqyNnJbJYaSoNTKIZAplxTLI3osUC8bCt+ptUyvAQ7S01T/8ZTh88DBxc8pmVXjutfFGD/9DMZ6ORjapgHV10JLswJvLy5QZ2AaB4koCuP4x0uUEoYnxqXAztk3BNFQOxrXyoyvQsF7nrStE6K6yuhK60r+mEC/c6wE/TYH+hSFf5S/jNeIWpzbI231XNVfC03iK7sPShpUrwAFaE3QQtzUffZsnQStQFly4EccaajHy1rrVg7Ttvd7Nw1YADqcFIknsSpOe7LDNkk09a9F2F/Y9fG/Jdb1cH/1yA+iFvZUgieVXWl+96Wjw0HM3ulNlPqQhsXDPmhgBIo2zSmeJaAGRYtTkv6tLvY8RvPUzBi91J0fJ072XW1bmywLJsFVvt9CRhU5rhSR4sqzbtIbJYywXrLBFqMNbc2xa8vIxnHohOFHl+i300/BE2hGD9xssKNzoe9BxnScgUFTVGL3eHn5G/BoN7U1e/aM8KTKRbiBpRrl+ZAqeyabIwl/hQ7fZ7UIpYpcF3I7566BqfsRi70Vz8MVNX4CDfQNfPhwnglWgfXd0Hb2bDxmy6gFgez3DksoXHh6lRt5TQPgnGzAaVi9C+kbPeHdpLHOMan49hnTqVjv4EZ+udgg3ms5hkTS1bvx/KMaX9Mjyz31LyEQZVn+vpUT66OB8AYnMukgq8aArCd5I/dVZwWkt8W8uToLFJI9+1by+YB1nlwk+CYaowT53C8UN674qNCvnY0m05Gv2cM2PniPM9QwkwiGbWVM4h0Rea4Tjf9D/liWBnkT6BXV9NVca4Vi79mMu7484FCkH+QIPv8gQ2bf15xU0X0rr7An7AQD4AvfV3oC0x+gY1YXtIQgZ3n8glOxmIt1b01T7ICYHUNvdrZ/f6vfx4jk1aMji+rJiwAkC4nFnQUHXLdqUtz+BfQPJ4NXCZFjT6vb8N7gJreLLOhRRx6OHV8e0n7aWRdkPE4OJL3nHw8X/8RTQDZwcfY58GyagU1Qgr5rp+km97nyUh6DUqkiZnYssVFc5ffRusAyiE1phwERzFUgjznNWsFdS9kG/MALxuXEUOq0rP328hJrFisWH2kkGdPxuoM41TVGT63cSNLxAWcDqKVCSg4/9P74YG/kmY7t8wB9+FY6OhQEwIZtULXtMBLf8d/ePuW8dBK2lF74g4GQ6n1wsd/2YNDdxYABTMakzKOAWy2VCjsNloCeduEU9nnSNO9YDrwAc9AZP5rV6/vpQhRMIfiymwGb9Gfy9QmUYVJLVBEQAm4djO+"
+      }],
+      "createTime": "2026-12-05T23:40:05.463Z"
+    }, {
+      "text": "اعطني انت مخطط اخر من الصفر لانشاء تطبيق ويب هنا في aistudio google بامكاناته  ومعاينته لكي اعرف مدى جوده فهمك للمشروع ثم سانتقل الا بناء تطبيق مشابه اندرويد",
+      "role": "user",
+      "tokenCount": 84,
+      "createTime": "2026-12-05T23:44:26.785Z"
+    }, {
+      "text": "**Analyzing User Request**\n\nI\u0027m carefully dissecting the user\u0027s request. It seems they need a web application blueprint for Google AI Studio, including design and capabilities, to assess its feasibility. I\u0027m focusing on the key needs and the specifics of the Google AI Studio environment to provide the best response.\n\n\n**Clarifying Project Scope**\n\nI\u0027m now clarifying the project\u0027s scope. The request is for a complete web app blueprint within Google AI Studio, focusing on capabilities and a live preview. This is a prototype to demonstrate understanding, **not** the final Android application. I\u0027m focusing on the live preview setup within AI Studio and highlighting its limitations, to be transparent about its capabilities.\n\n\n**Exploring Google AI Studio**\n\nI\u0027m currently marveling at the features Google AI Studio offers in 2026. Specifically, I\u0027m examining the Build Mode and its two platform modes: the Web App using React and Node.js with live previews and the Gemini API, alongside the SDK. This is a very intriguing offering!\n\n\n**Designing a Ground-Up Architecture**\n\nI\u0027m now focused on crafting a fresh architectural plan for an AI Studio web app. This goes beyond the HTML5 prototype; I\u0027m envisioning a next-gen AI Studio Web Workstation. The framework is React with TypeScript, possibly incorporating WebGL2/PixiJS or a custom GPU shader canvas, with the Web Audio API, and a Node.js/Gemini backend. This will allow for proper demonstrations of deep system understanding.\n\n\n**Analyzing RAKAN WS**\n\nI\u0027m now diving deep into the architecture of RAKAN WS. I\u0027m focusing on its three-layer separation and fixed assets structure with `STYLE_BIBLE`, `manifest.json`, and `description.md`. The design incorporates a `MasterClock` for a single timeline, pre-decoded audio buffers, and Socket-anchored VFX. I\u0027m also examining the deterministic DSL for `sequence` and `tracks`, along with the Mirror Director\u0027s Guide, `LEDGER`, and `Skills` framework, including a Meta-Skill implementation, Touch-to-Code bi-directional editing, and mobile-first, full-screen, adaptive viewport design considerations.\n\n\n**Optimizing Trigger Response**\n\nI\u0027m now zeroing in on optimizing trigger responses. My focus is on pre-baking SFX and ambience into AudioBuffers to minimize jitter, aiming for under 5ms. I\u0027m also considering synchronized export using WebCodecs and MediaRecorder.\n\n\n**Refining AI Studio Mapping**\n\nI\u0027m now clarifying the blueprint, focusing on mapping our architectural understanding 1-to-1 to Google AI Studio\u0027s Build Mode, starting with the Web and bridging to Android. It\u0027s crucial this includes all data structures, invariants, and failure mitigations. Also, I\u0027m working on a \"copy-ready\" Master Build Prompt, tailored for direct generation in AI Studio\u0027s live preview. I\u0027m double-checking every detail against the user\u0027s grounded knowledge and source files.\n\n\n",
+      "role": "model",
+      "tokenCount": 1851,
+      "isThought": true,
+      "parts": [{
+        "text": "**Analyzing User Request**\n\nI\u0027m carefully dissecting the user\u0027s request. It seems they need a web application blueprint for Google AI Studio, including design and capabilities, to assess its feasibility. I\u0027m focusing on the key needs and the specifics of the Google AI Studio environment to provide the best response.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Clarifying Project Scope**\n\nI\u0027m now clarifying the project\u0027s scope. The request is for a complete web app blueprint within Google AI Studio, focusing on capabilities and a live preview. This is a prototype to demonstrate understanding, **not** the final Android application. I\u0027m focusing on the live preview setup within AI Studio and highlighting its limitations, to be transparent about its capabilities.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Exploring Google AI Studio**\n\nI\u0027m currently marveling at the features Google AI Studio offers in 2026. Specifically, I\u0027m examining the Build Mode and its two platform modes: the Web App using React and Node.js with live previews and the Gemini API, alongside the SDK. This is a very intriguing offering!\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Designing a Ground-Up Architecture**\n\nI\u0027m now focused on crafting a fresh architectural plan for an AI Studio web app. This goes beyond the HTML5 prototype; I\u0027m envisioning a next-gen AI Studio Web Workstation. The framework is React with TypeScript, possibly incorporating WebGL2/PixiJS or a custom GPU shader canvas, with the Web Audio API, and a Node.js/Gemini backend. This will allow for proper demonstrations of deep system understanding.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Analyzing RAKAN WS**\n\nI\u0027m now diving deep into the architecture of RAKAN WS. I\u0027m focusing on its three-layer separation and fixed assets structure with `STYLE_BIBLE`, `manifest.json`, and `description.md`. The design incorporates a `MasterClock` for a single timeline, pre-decoded audio buffers, and Socket-anchored VFX. I\u0027m also examining the deterministic DSL for `sequence` and `tracks`, along with the Mirror Director\u0027s Guide, `LEDGER`, and `Skills` framework, including a Meta-Skill implementation, Touch-to-Code bi-directional editing, and mobile-first, full-screen, adaptive viewport design considerations.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Optimizing Trigger Response**\n\nI\u0027m now zeroing in on optimizing trigger responses. My focus is on pre-baking SFX and ambience into AudioBuffers to minimize jitter, aiming for under 5ms. I\u0027m also considering synchronized export using WebCodecs and MediaRecorder.\n\n\n",
+        "thought": true
+      }, {
+        "text": "**Refining AI Studio Mapping**\n\nI\u0027m now clarifying the blueprint, focusing on mapping our architectural understanding 1-to-1 to Google AI Studio\u0027s Build Mode, starting with the Web and bridging to Android. It\u0027s crucial this includes all data structures, invariants, and failure mitigations. Also, I\u0027m working on a \"copy-ready\" Master Build Prompt, tailored for direct generation in AI Studio\u0027s live preview. I\u0027m double-checking every detail against the user\u0027s grounded knowledge and source files.\n\n\n",
+        "thought": true
+      }],
+      "createTime": "2026-12-05T23:44:26.785Z"
+    }, {
+      "text": "هذا **مخطط هندسي كامل من الصفر** صُمّم خصيصاً ليعمل داخل **بيئة البناء والمعاينة في Google AI Studio (وضع Web App: React + TypeScript + خادم Node.js)**، ليكون **مختبر إثبات حيّ** تختبر به فهمي للمشروع ومعاييره أمام عينيك في المعاينة المباشرة، قبل أن ننتقل إلى النسخة الأصلية على أندرويد.\n\n---\n\n### ٠) الفرق الجوهري بين «النموذج السابق» وهذا «المخطط الجديد من الصفر»\n\nالنموذج السابق في مستودعك (`src/components/studio/*`) كان يعاني 5 نقاط ضعف تجعله يبدو كلعبة متصفح بسيطة:\n1. **الرسم بـ Canvas 2D مسطّح (`draw.ts`):** لا إضاءة حقيقية، لا خرائط عمق، لا موجة صدمة تشوّه الخلفية، والشخصيات مرسومة بخطوط بدائية (`moveTo/lineTo`) تتداخل عند الحركة.\n2. **صوت مولّد لحظياً بمذبذبات خام (`audio.ts`):** يصنع أصواتاً إلكترونية مصطنعة عند كل تشغيل بدل مخازن PCM مفكوكة مسبقاً وصدى مكاني حقيقي.\n3. **غياب المترجم التسلسلي (`sequence`):** كان يشغّل مسارات زمنية مطلقة فقط، وليس تسلسلات `after / then / await` التي تمنع تنفيذ الأوامر دفعة واحدة.\n4. **غياب التحرير اللمسي المربوط بالكود:** السحب باللمس على المسرح لتعديل مسار الدبابة أو توجيه البرج وتحويله فوراً إلى JSON لم يكن موجوداً.\n5. **اختلاط الدستور مع التطبيق:** في هذا المخطط، **الواجهة الأمامية على الهاتف لا يظهر فيها أي تعقيد مطوّرين**، بينما تعمل **قوانين الفصل والحوكمة والمستودع الموازي** في الخلفية كمحرك حقيقي.\n\n---\n\n### ١) المعمارية في Google AI Studio (التقنية وحدودها الصادقة)\n\nتتيح بيئة **Build Mode** في Google AI Studio إنشاء تطبيق ويب بواجهة **React** وخادم **Node.js** يعملان جنباً إلى جنب مع نافذة المعاينة المباشرة، مع حماية مفتاح **Gemini API** داخل الخادم لا داخل المتصفح.\n\nلذلك يُقسّم المشروع إلى **4 طبقات معزولة تماماً**:\n\n```text\nrakan-ws-web/\n├── client/src/\n│   ├── engine/                     ← [الطبقة 1: النواة — ممنوع لمسها عند إضافة الأصول]\n│   │   ├── clock/MasterClock.ts          ساعة مرجعية واحدة (AudioContext + Fixed 60Hz Step)\n│   │   ├── dsl/SequenceCompiler.ts       ترجمة sequence (after/delay) + tracks إلى خط زمني حتمي\n│   │   ├── dsl/CapabilitiesRegistry.ts   قائمة السماح الصارمة (Whitelist) + مدقق عربي قبل التشغيل\n│   │   ├── render/GpuStage.ts            محرك WebGL2 / PixiJS v8 (إضاءة + Shaders + 6 طبقات عمق)\n│   │   ├── rig/ProceduralSkeleton.ts     هيكل 7 أجزاء + IK + ارتداد السبطانة + تفاعل موجة الانفجار\n│   │   ├── vfx/SocketVfxEngine.ts        انطلاق المقذوف والوميض من Socket الفوهة الحقيقي\n│   │   ├── audio/PrebakedAudioGraph.ts   خبز وفك تشفير AudioBuffers مسبقاً + Convolution Reverb + Ducking\n│   │   ├── touch/TouchToAst.ts           تحويل السحب واللمس على الشاشة إلى مفاتيح .rakan.json\n│   │   └── export/DeterministicExporter.ts  تصدير WebM/MP4 متزامن (Canvas Stream + Audio Master Bus)\n│   ├── libraries/                  ← [الطبقة 2: المكتبات — كل أصل مجلد مستقل]\n│   │   ├── cast/\u003cid\u003e/{rig.json, description.md, style.json}\n│   │   ├── vehicles/\u003cid\u003e/{parts.json, sockets.json, description.md}\n│   │   ├── environments/\u003cid\u003e/{layers.json, palette.json, description.md}\n│   │   ├── vfx/\u003cid\u003e/{emitter.json, shader.glsl, description.md}\n│   │   ├── cameras/\u003cid\u003e/{curve.json, description.md}\n│   │   └── audio/{music,sfx,ambience}/\u003cid\u003e/{synthRecipe.json, description.md}\n│   ├── mirror/                     ← [الطبقة 3: المستودع الموازي — يولّد آلياً من المكتبات فقط]\n│   │   └── buildMirrorContext.ts         يُنتج \"دليل المخرج\" نصياً بلا سطر كود محرك واحد\n│   ├── governance/                 ← [الطبقة 4: الحوكمة والذاكرة]\n│   │   ├── LedgerStore.ts                سجل البصمات (IndexedDB + JSON Export) — لا حذف أبداً\n│   │   └── SkillsRegistry.ts             المهارة الأم + مهارات المراجعة الـ 8 قبل اعتماد أي أصل\n│   └── ui/                         ← [واجهة الهاتف الكاملة — 100dvh Mobile-First]\n│       ├── PhoneViewportShell.tsx        إطار هاتف full-screen في المعاينة (9:19.5 أو ملء الشاشة)\n│       ├── StageTab.tsx                  المسرح + شريط النقل + فلاتر العدسة + اللمس المباشر\n│       ├── DirectorAiTab.tsx             وكيل الإخراج (يتصل بالخادم ويقرأ RAKAN-MIRROR فقط)\n│       ├── ScriptTab.tsx                 محرر DSL + تقرير المدقق + التسلسل المرئي\n│       ├── LibrariesTab.tsx              كتالوج الأصول + اختبار الصوت + إضافة أصل عبر المهارة الأم\n│       └── GovernanceTab.tsx             أفلامي + السجل المقدس + بوابة المراجعة + زر التصدير\n└── server/                         ← [خادم Node.js في AI Studio]\n    ├── directorAgent.ts                  استدعاء Gemini API مع System Instruction \u003d RAKAN-MIRROR فقط\n    └── assetGenerator.ts                 توليد مسودة أصل (manifest + description.md) متوافقة مع STYLE_BIBLE\n```\n\n---\n\n### ٢) المعايير التقنية داخل كل نظام (كيف نرفع الجودة من «بدائي» إلى «سينمائي»)\n\n#### أ) محرك الرسم والفيزياء البصرية (`GpuStage.ts` + `ProceduralSkeleton.ts`)\nبدل خطوط Canvas 2D البسيطة:\n- **استخدام WebGL2 (عبر `PixiJS v8` أو Shaders مخصصة):**\n  1. **6 طبقات `Parallax` حقيقية** (`sky 0.05x`, `horizon 0.18x`, `mid_ruins 0.45x`, `ground 1.0x`, `actors/vehicles`, `foreground_occluders 1.35x`) مع عمق ميدان وضبابية نسبية للخلفية.\n  2. **إضاءة ديناميكية + Shader تشويه حراري:** عند لحظة الإطلاق أو الانفجار (`vfx.explosion_layered_md`)، يولّد الشيدر موجة دائرية متمددة **تشوّه البكسلات خلفها فعلياً**، وتُضيء الشخصيات والركام بلون النار من جهة الانفجار (`Directional Rim Light`) حسب موقعها الفعلي.\n  3. **هيكل عظمي من 7 أجزاء + فيزياء إجرائية:** كل شخصية (`head`, `torso`, `arm_f`, `arm_b`, `leg_f`, `leg_b`, `gear`) مربوطة بمفاصل. عند سقوط قذيفة قرب القائد، لا نرسم حركة جامدة؛ بل يُحسب متجه الصدمة من موقع الانفجار إلى موقع الممثل، فينحني الجذع للخلف، وتتأرجح الذراعان بالقصور الذاتي، وتعود للوقفة بـ `Spring Damper` حتمي مرتبط بالـ `seed`.\n  4. **الآلية والـ `Sockets`:** الدبابة مبنية من 4 عقد مستقلة (`hull`, `turret`, `barrel`, `treads`). العجلات/الجنزير تدور بمقدار المسافة المقطوعة (`Δx / radius`). البرج يلتف نحو `turret.aim`. السبطانة ترتد للخلف لحظة الإطلاق بمقدار `18px` ثم تعود ببطء هيدروليكي، و**الصاروخ/القذيفة ووميض الفوهة يخرجان من الإحداثيات التحويلية الحقيقية لعقدة `socket.muzzle_main`**.\n\n#### ب) هندسة الصوت بلا تأخير (`PrebakedAudioGraph.ts`)\nلماذا كان الصوت يتأخر أو يبدو ضعيفاً؟ لأن توليده أو فك تشفيره يتم لحظة الحدث. الحل هنا:\n- **مرحلة التحضير (`Pre-bake` قبل التشغيل):** عند تحميل السيناريو، يستخدم المحرك `OfflineAudioContext` لخبز كل مؤثر صوتي مطلوب مسبقاً في `AudioBuffer` جاهز في الذاكرة (مع طبقات متعددة: ضغط هوائي تحت 80Hz + فرقعة حادة + ذيل صدى مدينة عبر **Impulse Response Convolution Reverb**).\n- **الساعة المرجعية الواحدة (`MasterClock.ts`):**\n  - في التشغيل الحي: `t \u003d AudioContext.currentTime - startAt` — الصورة تقرأ الساعة من الصوت وليس العكس، وكل المؤثرات مجدولة مسبقاً (`source.start(startAt + event.t)`). النتيجة: **انحراف زمني صفري عملياً (`\u003c 2ms`)**.\n  - **5 قنوات صوتية (`Buses`):** `Master` (عليه `DynamicsCompressor` لمنع التشويه عند الانفجارات) ← `Music`, `SFX`, `Dialogue`, `Ambience`.\n  - **الصمت المقصود + Ducking:** فترات `silence` والحوار تخفض قناة `Music` تلقائياً عبر `exponentialRampToValueAtTime`.\n\n#### ج) لغة السيناريو (`SequenceCompiler.ts`) — حل مشكلة التنفيذ دفعة واحدة\nالمحرّك يقبل صيغتين معاً في `.rakan.json`:\n1. **`tracks` المطلقة** (التوقيت بالثانية).\n2. **`sequence` التسلسلية** (`id`, `after: \"prev\" | \"\u003cstep_id\u003e\"`, `delay`, `duration`, `action`, `params`).\nيقوم `SequenceCompiler` **قبل التشغيل** بتحويل خطوات `sequence` إلى جدول زمني مسطّح ومرتب تصاعدياً، ثم يمرره إلى `CapabilitiesRegistry` للتحقق. إن وُجد معرف غير مسجل أو مسار غير مرتب أو إطلاق بدون `muzzle` أو موسيقى بدون `fadeIn/fadeOut`، **يُرفض التشغيل فوراً بتقرير عربي يشير إلى المسار والحقل**.\n\n#### د) التحرير باللمس ⇄ الكود (`TouchToAst.ts`)\n- في شاشة الفيلم، يفعل المستخدم وضع **«تحرير لمسي»**:\n  - يسحب الدبابة أو القائد بإصبعه على الشاشة في أي لحظة زمنية → يظهر المسار كخط منقط على الأرض.\n  - يضغط زر «توجيه / إطلاق» على أي هدف على الشاشة → يُسجّل الحدث مع `socket.muzzle_main` وإحداثيات الهدف النسبية `[0..1]`.\n  - بمجرد رفع الإصبع، يُحدَّث كود `.rakan.json` في تبويب السيناريو فوراً مع تنعيم النقاط الزائدة، وتبقى النسخة اليدوية والبرمجية متطابقتين.\n\n#### هـ) وكيل الإخراج الذكي داخل AI Studio (`server/directorAgent.ts`)\n- هنا نستثمر وجود **Gemini API** داخل خادم AI Studio بذكاء:\n  - تكتب طلباً بالعربية مثل: *\"كمين عند الفجر: الشاحنة تدخل مسرعة ثم تطلق، القائد زيد يركض للاحتماء، صمت تام ثانية واحدة، ثم الدبابة ترد بقذيفة من مسافة قريبة.\"*\n  - الخادم **لا يرى أي كود محرك** — يُحقن في `systemInstruction` ملف **`RAKAN-MIRROR` المولَّد آلياً** فقط (الأوصاف النصية + قواعد DSL + مثال ذهبي + `Structured Output JSON Schema`).\n  - يعود الـ JSON، يدخل تلقائياً في `CapabilitiesRegistry`، إن مرّ بسلام يُشغَّل المشهد فوراً في أقل من ثوانٍ!\n\n---\n\n### ٣) واجهة الهاتف الحقيقية داخل المعاينة (`100dvh` Mobile-First)\n\nلكي تختبر في AI Studio تجربة **تطبيق هاتف كامل الحجم وليس موقع سطح مكتب**:\n- عند فتح التطبيق على شاشة كبيرة (كمبيوتر أو نافذة AI Studio العريضة)، يظهر **إطار هاتف أنيق متمركزاً** (`aspect-[9/19.5]` أو `max-w-[430px] h-[100dvh]`) مع زر في الأعلى للتبديل بين «معاينة إطار الهاتف» و«ملء الشاشة». وعلى الهاتف الفعلي يملأ الشاشة بالكامل `100dvh` مع احترام `env(safe-area-inset-*)`.\n- **شريط تنقل سفلي بـ 5 تبويبات لمسية كبيرة:**\n  1. **الفيلم (`Stage`):** الشاشة السينمائية `16:9` + زر تدوير لملء الشاشة أفقياً + شريط السحب الزمني + وضع التحرير اللمسي + فلاتر الألوان (غروب / تيل / نوار / عسكري) + زر تصدير فيديو متزامن.\n  2. **المخرج AI (`Director`):** كتابة فكرة المشهد → توليد سيناريو متكامل عبر `RAKAN-MIRROR` + لوحة فحص الجودة الإخراجية (درجة من 100 + إصلاح تلقائي بضغطة).\n  3. **السيناريو (`Code`):** كود `.rakan.json` + خط زمني مصغّر للمسارات + أخطاء المدقق الفورية + استيراد/تصدير.\n  4. **المكتبة (`Assets`):** كل الأصول مصنفة (شخصيات، آليات، بيئات، كاميرات، مؤثرات، أصوات)، مع **معاينة صوتية حية**، وزر **«أضف أصلاً جديداً وفق المهارة الأم»** (تضيف أصلًا فيتشغّل فحص الأسلوب + `manifest` + `description.md` + تحديث `RAKAN-MIRROR` آلياً!).\n  5. **الحوكمة (`Ledger`):** سجل البصمات المقدس (`LG-XXXX`) لا يُحذف منه شيء + قائمة المهارات + مشاريع الأفلام المحفوظة + حالة بوابات المراجعة الـ 8.\n\n---\n\n### ٤) اختبار القبول الذي ستحكم به عليّ عندما يُبنى هذا التطبيق\n\nقبل أن ننتقل من الويب إلى بناء التطبيق الأصلي للأندرويد، هذه 6 اختبارات عملية ستنفذها بنفسك في معاينة AI Studio لترى مدى نجاح التصميم:\n\n1. **اختبار الفوهة:** حرّك الدبابة، ثم أطلق القذيفة — هل خرج الوميض والقذيفة من طرف السبطانة المتحرك فعلاً أم من منتصف الشاشة؟\n2. **اختبار الـ 0ms صوت:** أوقف الموسيقى وشغّل لحظة الانفجار بالعرض البطيء (`0.5x`) — هل يبدأ صوت الإطلاق والانفجار متطابقاً مع وميض الإطار نفسه؟\n3. **اختبار الكود الواحد والمخرج AI:** اطلب مشهداً درامياً جديداً باللغة العربية فقط — هل التزم الوكيل بالمعرفات المسجلة فقط؟ هل مرّ من المدقق؟ وهل تحرّك المشهد مع صمت مقصود قبل الحوار؟\n4. **اختبار التحرير اللمسي:** اسحب شخصية بإصبعك أثناء التوقيت `4s` إلى `8s` — هل تغيرت إحداثياتها في تبويب الكود وعاد التشغيل يتبع مسارك الجديد؟\n5. **اختبار التوسعة بلا كسر:** أضف شخصية أو مؤثراً من تبويب المكتبة — هل ظهر وصفه فوراً في `RAKAN-MIRROR` للوكيل دون أن تنكسر المشاهد الذهبية السابقة، وسُجلت بصمة في `Ledger`؟\n6. **اختبار التصدير:** صدّر المشهد إلى فيديو وشغّله — هل خرجت الصورة مع الصوت متزامنة وبدون HUD التصحيح؟\n\n---\n\n### ٥) كيف ننفّذ هذا المخطط الآن داخل Google AI Studio؟\n\nإذا كان هذا المخطط يطابق رؤيتك ويقنعك هندسياً، يمكنك استخدام **الموجّه الجاهز** أدناه مباشرة داخل **وضع البناء (`Build` ← `Web`)** في Google AI Studio، وسيبدأ في توليد الملفات وتشغيل المعاينة الحيّة أمامك فوراً؛ أو أخبرني ما الذي تريد تعديله/إضافته في المخطط قبل التوليد:\n\n```markdown\nابنِ تطبيق الويب \"RAKAN WS — استوديو الإخراج السينمائي البرمجي\" من الصفر وفق المعمارية التالية بالكامل، وبتصميم Mobile-First (واجهة هاتف كاملة 100dvh داخل إطار هاتف متمركز على الشاشات الكبيرة مع دعم التوسع لملء الشاشة، وباللغة العربية RTL):\n\n1. افصل الكود بصرامة إلى 4 طبقات:\n   - engine/: MasterClock (ساعة واحدة تقودها AudioContext)، SequenceCompiler (يدعم sequence بـ after/delay وtracks المطلقة)، CapabilitiesRegistry (قائمة سماح صارمة ومدقق أخطاء عربي قبل التشغيل)، GpuStage (WebGL2 أو PixiJS v8 بـ 6 طبقات Parallax + إضاءة انفجار ديناميكية + Shader موجة صدمة)، ProceduralSkeleton (هيكل 7 أجزاء يتأثر بموجة الصدمة فيزيائياً)، SocketVfxEngine (إطلاق المقذوفات ووميض الفوهة من عقدة socket.muzzle_main الحقيقية)، PrebakedAudioGraph (خبز وفك تشفير AudioBuffers مسبقاً في OfflineAudioContext + Convolution Reverb + قنوات Music/SFX/Dialogue/Ambience + Ducking في فترات الصمت)، TouchToAst (سحب الممثلين والآليات على المسرح وتحويل الحركة إلى مفاتيح .rakan.json)، DeterministicExporter (تصدير فيديو WebM متزامن مع مسار الصوت بدون HUD).\n   - libraries/: أصول أولية كاملة بـ manifest.json + description.md لكل من:\n     * cast.zaid_v1, cast.civilian_amira_v1\n     * veh.t72_desert (مع socket.muzzle_main وبرج وسبطانة مرتدة), veh.technical_pickup_v1 (مع socket.muzzle_mg)\n     * env.city.ruins_dusk, env.desert.road_noon (6 طبقات عمق لكل منهما)\n     * cam.establishing_wide, cam.low_tracking, cam.push_in_slow, cam.handheld_combat, cam.orbit_reveal, cam.whip_pan, cam.dolly_zoom\n     * vfx.explosion_layered_md, vfx.muzzle_flash_heavy, vfx.muzzle_flash_light, vfx.shell_ap, vfx.missile_launch_atgm, vfx.dust_ambient, vfx.heat_haze\n     * mus.tension_bed_low, mus.war_theme_brass, amb.city_wind_low, amb.desert_heat_wind, sfx.cannon_fire_close, sfx.explosion_mid_distance, sfx.debris_fall, sfx.hmg_burst_close\n   - mirror/: مولّد آلي لـ RAKAN-MIRROR يبني دليل المخرج والأوصاف النصية فقط من libraries/ دون أي كود من engine/.\n   - governance/: سجل البصمات المقدس Ledger (يحفظ في IndexedDB/localStorage بلا حذف) + المهارة الأم CREATE_A_SKILL + 8 بوابات مراجعة عند إضافة أصل جديد.\n\n2. أضف مسار خادم Node.js (/api/direct-ai) يستخدم @google/genai على الخادم فقط (مع قراءة GEMINI_API_KEY من البيئة) حيث يحصل النموذج في systemInstruction على RAKAN-MIRROR فقط ويُخرج سيناريو .rakan.json مضبوطاً بالـ schema، مع خيار احتياطي محلي فوري عند عدم توفر المفتاح.\n\n3. اجعل التطبيق يفتح مباشرة على الشاشة الرئيسية للاستوديو مع المثال الذهبي scn.aleppo.001 جاهزاً للتشغيل، وشريط تنقل سفلي من 5 تبويبات: (الفيلم | المخرج AI | السيناريو | المكتبة | السجل والأفلام).\n\n4. بعد اكتمال البناء، تأكد من عدم وجود أي أخطاء TypeScript أو تشغيل، وأن كل أزرار التشغيل والتصدير والتحرير اللمسي وتوليد المشهد تعمل بسلاسة في المعاينة.\n```\n\n\u003e **تذكير هام للمرحلة التالية:** بمجرد أن تتحقق بنفسك من جودة المحرك والـ DSL والمستودع الموازي هنا في المعاينة، يمكنك في Google AI Studio نفسه التبديل إلى **وضع Android (`Kotlin + Jetpack Compose`)** أو استكمال مستودع **Godot 4.3+** الذي أسسته، ونقل نفس العقد (`.rakan.json` + `RAKAN-MIRROR` + `CapabilitiesRegistry`) إليه بالكامل.",
+      "role": "model",
+      "grounding": {
+        "corroborationSegments": [{
+          "index": 222,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQG9N1BstXv3jA8M4gcWIgElb7VRXD9rPi1IgK4cq8bnpPbLHSAqlXx-7_5ZE6fQoWdsAFy3jLBfNJLXQ8vdQfgR-Td256TIneSZ-bWe5f289NJow6qxJc4r50NYN7B9MiSRm9eABVQb_oQ%3D",
+          "footnoteNumber": 1
+        }, {
+          "index": 2416,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQG9N1BstXv3jA8M4gcWIgElb7VRXD9rPi1IgK4cq8bnpPbLHSAqlXx-7_5ZE6fQoWdsAFy3jLBfNJLXQ8vdQfgR-Td256TIneSZ-bWe5f289NJow6qxJc4r50NYN7B9MiSRm9eABVQb_oQ%3D",
+          "footnoteNumber": 1
+        }, {
+          "index": 2511,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQG9N1BstXv3jA8M4gcWIgElb7VRXD9rPi1IgK4cq8bnpPbLHSAqlXx-7_5ZE6fQoWdsAFy3jLBfNJLXQ8vdQfgR-Td256TIneSZ-bWe5f289NJow6qxJc4r50NYN7B9MiSRm9eABVQb_oQ%3D",
+          "footnoteNumber": 1
+        }, {
+          "index": 2511,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGS78svZrDnQ65sY6BLaVSUbx3MUeIryNCvx7KYbBa8U9qUkDrJ2BkLwVoKedKdbC3TEH8trJ5x1js7XZYJc6Qm-nKRSv9tpLRL1OMXYqX9Pi2x_scYwZ4kaqVS1ud1LFuFSLtsbhiHJRg%3D",
+          "footnoteNumber": 2
+        }, {
+          "index": 11794,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQG9N1BstXv3jA8M4gcWIgElb7VRXD9rPi1IgK4cq8bnpPbLHSAqlXx-7_5ZE6fQoWdsAFy3jLBfNJLXQ8vdQfgR-Td256TIneSZ-bWe5f289NJow6qxJc4r50NYN7B9MiSRm9eABVQb_oQ%3D",
+          "footnoteNumber": 1
+        }, {
+          "index": 16891,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQG9N1BstXv3jA8M4gcWIgElb7VRXD9rPi1IgK4cq8bnpPbLHSAqlXx-7_5ZE6fQoWdsAFy3jLBfNJLXQ8vdQfgR-Td256TIneSZ-bWe5f289NJow6qxJc4r50NYN7B9MiSRm9eABVQb_oQ%3D",
+          "footnoteNumber": 1
+        }, {
+          "index": 21185,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQG9N1BstXv3jA8M4gcWIgElb7VRXD9rPi1IgK4cq8bnpPbLHSAqlXx-7_5ZE6fQoWdsAFy3jLBfNJLXQ8vdQfgR-Td256TIneSZ-bWe5f289NJow6qxJc4r50NYN7B9MiSRm9eABVQb_oQ%3D",
+          "footnoteNumber": 1
+        }, {
+          "index": 21185,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFWxwS0rfB4kdWRt4FFysfwETg0aTBWqgJO-u-28viBRDgR6C2C-mdh7i_Phs7HSGe2D70Evc4TR0rcdd1YjoqRM8QlTXrC-QTs5LmHz4_8ZiwtMzcUKB1UorW4s0YNlr1ICF5_fNc%3D",
+          "footnoteNumber": 3
+        }],
+        "webSearchQueries": ["\"Google AI Studio\" build app preview React Vite Gemini API", "Google AI Studio app builder client side preview capabilities"],
+        "groundingSources": [{
+          "referenceNumber": 1,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQG9N1BstXv3jA8M4gcWIgElb7VRXD9rPi1IgK4cq8bnpPbLHSAqlXx-7_5ZE6fQoWdsAFy3jLBfNJLXQ8vdQfgR-Td256TIneSZ-bWe5f289NJow6qxJc4r50NYN7B9MiSRm9eABVQb_oQ%3D",
+          "title": "google.com"
+        }, {
+          "referenceNumber": 2,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGS78svZrDnQ65sY6BLaVSUbx3MUeIryNCvx7KYbBa8U9qUkDrJ2BkLwVoKedKdbC3TEH8trJ5x1js7XZYJc6Qm-nKRSv9tpLRL1OMXYqX9Pi2x_scYwZ4kaqVS1ud1LFuFSLtsbhiHJRg%3D",
+          "title": "klavity.in"
+        }, {
+          "referenceNumber": 3,
+          "uri": "https://www.google.com/url?sa\u003dE\u0026q\u003dhttps%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQFWxwS0rfB4kdWRt4FFysfwETg0aTBWqgJO-u-28viBRDgR6C2C-mdh7i_Phs7HSGe2D70Evc4TR0rcdd1YjoqRM8QlTXrC-QTs5LmHz4_8ZiwtMzcUKB1UorW4s0YNlr1ICF5_fNc%3D",
+          "title": "google.com"
+        }]
+      },
+      "finishReason": "STOP",
+      "tokenCount": 5135,
+      "parts": [{
+        "text": "هذا **مخط"
+      }, {
+        "text": "ط هندسي كامل من الصفر** صُمّم خصيصاً ليعمل داخل **بيئة البناء والمع"
+      }, {
+        "text": "اينة في Google AI Studio (وضع Web App: React + TypeScript + خادم Node.js)**"
+      }, {
+        "text": "، ليكون **مختبر إثبات حيّ** تختبر به فهمي للمشروع ومع"
+      }, {
+        "text": "اييره أمام عينيك في المعاينة المباشرة، قبل أن ننتقل إلى النسخة الأصلية على أندرويد."
+      }, {
+        "text": "\n\n---\n\n### ٠) الفرق الجوهري بين «النموذج السابق» وهذا «المخطط الجديد من الصفر"
+      }, {
+        "text": "»\n\nالنموذج السابق في مستودعك (`src/components/studio/*`) كان يعاني 5"
+      }, {
+        "text": " نقاط ضعف تجعله يبدو كلعبة متصفح بسيطة:\n1. **الرسم بـ Canvas 2D مس"
+      }, {
+        "text": "طّح (`draw.ts`):** لا إضاءة حقيقية، لا خرائط عمق،"
+      }, {
+        "text": " لا موجة صدمة تشوّه الخلفية، والشخصيات مرسومة بخطوط بدائية (`move"
+      }, {
+        "text": "To/lineTo`) تتداخل عند الحركة.\n2. **صوت مولّد لحظياً بمذبذبات خام"
+      }, {
+        "text": " (`audio.ts`):** يصنع أصواتاً إلكترونية مصطنعة عند كل تشغيل بدل مخازن PCM"
+      }, {
+        "text": " مفكوكة مسبقاً وصدى مكاني حقيقي.\n3. **غياب المترجم التس"
+      }, {
+        "text": "لسلي (`sequence`):** كان يشغّل مسارات زمنية مطلقة فقط، وليس تسلسلات `after"
+      }, {
+        "text": " / then / await` التي تمنع تنفيذ الأوامر دفعة واحدة.\n4. **غياب التحرير ال"
+      }, {
+        "text": "لمسي المربوط بالكود:** السحب باللمس على المسرح لتعديل مسار الدبابة أو توجيه البرج"
+      }, {
+        "text": " وتحويله فوراً إلى JSON لم يكن موجوداً.\n5. **اختلاط الدستور مع التطبيق"
+      }, {
+        "text": ":** في هذا المخطط، **الواجهة الأمامية على الهاتف لا يظهر فيها أي تعقيد مط"
+      }, {
+        "text": "وّرين**، بينما تعمل **قوانين الفصل والحوكمة والمستودع الموازي** في الخ"
+      }, {
+        "text": "لفية كمحرك حقيقي.\n\n---\n\n### ١) المعمارية في Google AI Studio (التقنية وحد"
+      }, {
+        "text": "ودها الصادقة)\n\nتتيح بيئة **Build Mode** في Google AI Studio إنشاء تطبيق ويب بواجهة **React"
+      }, {
+        "text": "** وخادم **Node.js** يعملان جنباً إلى جنب مع نافذة المعاينة المباشرة"
+      }, {
+        "text": "، مع حماية مفتاح **Gemini API** داخل الخادم لا داخل المتصفح"
+      }, {
+        "text": ".\n\nلذلك يُقسّم المشروع إلى **4 طبقات معزولة تماماً**:\n\n"
+      }, {
+        "text": "```text\nrakan-ws-web/\n├── client/src/\n│   ├── engine/                     ←"
+      }, {
+        "text": " [الطبقة 1: النواة — ممنوع لمسها عند إضافة الأصول]\n│   │   ├──"
+      }, {
+        "text": " clock/MasterClock.ts          ساعة مرجعية واحدة (AudioContext + Fixed 60Hz Step)\n│   │   ├──"
+      }, {
+        "text": " dsl/SequenceCompiler.ts       ترجمة sequence (after/delay) + tracks إلى خط زمني ح"
+      }, {
+        "text": "تمي\n│   │   ├── dsl/CapabilitiesRegistry.ts   قائمة السماح الصارمة (Whitelist) + مدقق"
+      }, {
+        "text": " عربي قبل التشغيل\n│   │   ├── render/GpuStage.ts            محرك WebGL2 / PixiJS v8"
+      }, {
+        "text": " (إضاءة + Shaders + 6 طبقات عمق)\n│   │   ├── rig/Procedural"
+      }, {
+        "text": "Skeleton.ts     هيكل 7 أجزاء + IK + ارتداد السبطانة + تفاعل موجة الان"
+      }, {
+        "text": "فجار\n│   │   ├── vfx/SocketVfxEngine.ts        انطلاق المقذوف وال"
+      }, {
+        "text": "وميض من Socket الفوهة الحقيقي\n│   │   ├── audio/PrebakedAudioGraph.ts   خب"
+      }, {
+        "text": "ز وفك تشفير AudioBuffers مسبقاً + Convolution Reverb + Ducking\n│   │   ├── touch/TouchToAst"
+      }, {
+        "text": ".ts           تحويل السحب واللمس على الشاشة إلى مفاتيح .rakan.json\n│   │   └── export/DeterministicExporter.ts  تصدير WebM/MP4 متزامن (Canvas Stream + Audio Master Bus)\n│   ├── libraries"
+      }, {
+        "text": "/                  ← [الطبقة 2: المكتبات — كل أصل مجلد مستقل]\n│   │   "
+      }, {
+        "text": "├── cast/\u003cid\u003e/{rig.json, description.md, style.json}\n│   │   ├── vehicles/\u003cid\u003e/{parts"
+      }, {
+        "text": ".json, sockets.json, description.md}\n│   │   ├── environments/\u003cid\u003e/{layers."
+      }, {
+        "text": "json, palette.json, description.md}\n│   │   ├── vfx/\u003cid\u003e/{emitter.json, shader"
+      }, {
+        "text": ".glsl, description.md}\n│   │   ├── cameras/\u003cid\u003e/{curve.json, description."
+      }, {
+        "text": "md}\n│   │   └── audio/{music,sfx,ambience}/\u003cid\u003e/{synthRecipe.json, description.md}\n"
+      }, {
+        "text": "│   ├── mirror/                     ←"
+      }, {
+        "text": " [الطبقة 3: المستودع الموازي — يولّد آلياً من المكتبات فقط]\n│   │   └── buildMirrorContext.ts         يُنتج \"دليل المخرج\" نص"
+      }, {
+        "text": "ياً بلا سطر كود محرك واحد\n│   ├── governance/                 ←"
+      }, {
+        "text": " [الطبقة 4: الحوكمة والذاكرة]\n│   │   ├── LedgerStore.ts                سجل البصمات (IndexedDB + JSON"
+      }, {
+        "text": " Export) — لا حذف أبداً\n│   │   └── SkillsRegistry.ts             المهارة الأم + مهارات المراجعة ال"
+      }, {
+        "text": "ـ 8 قبل اعتماد أي أصل\n│   └── ui/                         ←"
+      }, {
+        "text": " [واجهة الهاتف الكاملة — 100dvh Mobile-First]\n│       ├── PhoneViewportShell.tsx        إطار هاتف full-screen في المعاينة (9"
+      }, {
+        "text": ":19.5 أو ملء الشاشة)\n│       ├── StageTab.tsx                  المسرح + ش"
+      }, {
+        "text": "ريط النقل + فلاتر العدسة + اللمس المباشر\n│       ├── DirectorAiTab.tsx             وكيل الإ"
+      }, {
+        "text": "خراج (يتصل بالخادم ويقرأ RAKAN-MIRROR فقط)\n│       ├── ScriptTab.tsx                 "
+      }, {
+        "text": "محرر DSL + تقرير المدقق + التسلسل المرئي\n│       ├── LibrariesTab.tsx              كتالوج الأصول + اختبار"
+      }, {
+        "text": " الصوت + إضافة أصل عبر المهارة الأم\n│       └── GovernanceTab.tsx             أفلامي + السجل المقد"
+      }, {
+        "text": "س + بوابة المراجعة + زر التصدير\n└── server/                         ←"
+      }, {
+        "text": " [خادم Node.js في AI Studio]\n    ├── directorAgent.ts                  استدعاء Gemini API مع System Instruction \u003d RAKAN-MIRROR فقط\n    "
+      }, {
+        "text": "└── assetGenerator.ts                 توليد مسودة أصل (manifest + description.md) متوافقة مع STYLE"
+      }, {
+        "text": "_BIBLE\n```\n\n---\n\n### ٢) المعايير التقنية داخل كل نظام (كيف نرفع الجودة"
+      }, {
+        "text": " من «بدائي» إلى «سينمائي»)\n\n#### أ) محرك الرسم والفيزياء البصرية (`Gpu"
+      }, {
+        "text": "Stage.ts` + `ProceduralSkeleton.ts`)\nبدل خطوط Canvas 2D البسيطة:\n- **است"
+      }, {
+        "text": "خدام WebGL2 (عبر `PixiJS v8` أو Shaders مخصصة):**\n  1. **6 طبق"
+      }, {
+        "text": "ات `Parallax` حقيقية** (`sky 0.05x`, `horizon 0.18x`, "
+      }, {
+        "text": "`mid_ruins 0.45x`, `ground 1.0x`, `actors/vehicles`, `foreground_occluders"
+      }, {
+        "text": " 1.35x`) مع عمق ميدان وضبابية نسبية للخلفية.\n  2. **"
+      }, {
+        "text": "إضاءة ديناميكية + Shader تشويه حراري:** عند لحظة الإطلاق أو الانفجار (`v"
+      }, {
+        "text": "fx.explosion_layered_md`)، يولّد الشيدر موجة دائرية متمددة **تشوّه الب"
+      }, {
+        "text": "كسلات خلفها فعلياً**، وتُضيء الشخصيات والركام بلون النار من جهة الان"
+      }, {
+        "text": "فجار (`Directional Rim Light`) حسب موقعها الفعلي.\n  3. **هيكل عظمي من 7 أجزاء +"
+      }, {
+        "text": " فيزياء إجرائية:** كل شخصية (`head`, `torso`, `arm_f`, `arm_b"
+      }, {
+        "text": "`, `leg_f`, `leg_b`, `gear`) مربوطة بمفاصل. عند سقوط قذيفة قرب"
+      }, {
+        "text": " القائد، لا نرسم حركة جامدة؛ بل يُحسب متجه الصدمة من موقع الانفجار إلى"
+      }, {
+        "text": " موقع الممثل، فينحني الجذع للخلف، وتتأرجح الذراعان بالقصور الذاتي"
+      }, {
+        "text": "، وتعود للوقفة بـ `Spring Damper` حتمي مرتبط بالـ `seed`.\n  4"
+      }, {
+        "text": ". **الآلية والـ `Sockets`:** الدبابة مبنية من 4 عقد مستقلة (`hull`, `tur"
+      }, {
+        "text": "ret`, `barrel`, `treads`). العجلات/الجنزير تدور بمقدار المسافة المقطوعة (`Δx /"
+      }, {
+        "text": " radius`). البرج يلتف نحو `turret.aim`. السبطانة ترتد للخلف لحظة"
+      }, {
+        "text": " الإطلاق بمقدار `18px` ثم تعود ببطء هيدروليكي، و**الص"
+      }, {
+        "text": "اروخ/القذيفة ووميض الفوهة يخرجان من الإحداثيات التحويلية الح"
+      }, {
+        "text": "قيقية لعقدة `socket.muzzle_main`**.\n\n#### ب) هندسة الصوت بلا تأخير (`Pre"
+      }, {
+        "text": "bakedAudioGraph.ts`)\nلماذا كان الصوت يتأخر أو يبدو ضعيفاً؟ لأن تول"
+      }, {
+        "text": "يده أو فك تشفيره يتم لحظة الحدث. الحل هنا:\n- **مرحلة التحضير (`Pre-bake"
+      }, {
+        "text": "` قبل التشغيل):** عند تحميل السيناريو، يستخدم المحرك `OfflineAudioContext` لخبز كل مؤثر صوتي مطلوب مسبقاً في"
+      }, {
+        "text": " `AudioBuffer` جاهز في الذاكرة (مع طبقات متعددة: ضغط هوائي تحت 8"
+      }, {
+        "text": "0Hz + فرقعة حادة + ذيل صدى مدينة عبر **Impulse Response Convolution Reverb**).\n- **الساعة الم"
+      }, {
+        "text": "رجعية الواحدة (`MasterClock.ts`):**\n  - في التشغيل الحي: `t \u003d AudioContext.current"
+      }, {
+        "text": "Time - startAt` — الصورة تقرأ الساعة من الصوت وليس العكس، وكل المؤثرات مجدولة مسبقاً (`source."
+      }, {
+        "text": "start(startAt + event.t)`). النتيجة: **انحراف زمني صفري عملياً ("
+      }, {
+        "text": "`\u003c 2ms`)**.\n  - **5 قنوات صوتية (`Buses`):** `Master` (ع"
+      }, {
+        "text": "ليه `DynamicsCompressor` لمنع التشويه عند الانفجارات) ← `Music`, `SFX`, `Dialogue"
+      }, {
+        "text": "`, `Ambience`.\n  - **الصمت المقصود + Ducking:** فترات `silence` والح"
+      }, {
+        "text": "وار تخفض قناة `Music` تلقائياً عبر `exponentialRampToValueAtTime`.\n\n#### ج) لغة السيناريو"
+      }, {
+        "text": " (`SequenceCompiler.ts`) — حل مشكلة التنفيذ دفعة واحدة\nالمحرّك يقبل صيغتين"
+      }, {
+        "text": " معاً في `.rakan.json`:\n1. **`tracks` المطلقة** (التوقيت بالثانية"
+      }, {
+        "text": ").\n2. **`sequence` التسلسلية** (`id`, `after: \"prev\" | \"\u003cstep_id\u003e\"`, `delay`,"
+      }, {
+        "text": " `duration`, `action`, `params`).\nيقوم `SequenceCompiler` **قبل التشغيل** بتحويل خط"
+      }, {
+        "text": "وات `sequence` إلى جدول زمني مسطّح ومرتب تصاعدياً، ثم يمرره إلى"
+      }, {
+        "text": " `CapabilitiesRegistry` للتحقق. إن وُجد معرف غير مسجل أو مسار غير مرتب أو إطلاق"
+      }, {
+        "text": " بدون `muzzle` أو موسيقى بدون `fadeIn/fadeOut`، **يُرفض التشغيل فو"
+      }, {
+        "text": "راً بتقرير عربي يشير إلى المسار والحقل**.\n\n#### د) التحرير باللمس ⇄ الك"
+      }, {
+        "text": "ود (`TouchToAst.ts`)\n- في شاشة الفيلم، يفعل المستخدم وضع **«تحرير لمسي»"
+      }, {
+        "text": "**:\n  - يسحب الدبابة أو القائد بإصبعه على الشاشة في أي لحظة زمنية → يظهر المس"
+      }, {
+        "text": "ار كخط منقط على الأرض.\n  - يضغط زر «توجيه / إطلاق» على أي هدف على"
+      }, {
+        "text": " الشاشة → يُسجّل الحدث مع `socket.muzzle_main` وإحداثيات الهدف الن"
+      }, {
+        "text": "سبية `[0..1]`.\n  - بمجرد رفع الإصبع، يُحدَّث كود `."
+      }, {
+        "text": "rakan.json` في تبويب السيناريو فوراً مع تنعيم النقاط الزائدة، وتبقى"
+      }, {
+        "text": " النسخة اليدوية والبرمجية متطابقتين.\n\n#### هـ) وكيل الإخراج الذكي داخل AI"
+      }, {
+        "text": " Studio (`server/directorAgent.ts`)\n- هنا نستثمر وجود **Gemini API** داخل خادم AI"
+      }, {
+        "text": " Studio بذكاء:\n  - تكتب طلباً بالعربية مثل: *\"كم"
+      }, {
+        "text": "ين عند الفجر: الشاحنة تدخل مسرعة ثم تطلق، القائد زيد يركض للا"
+      }, {
+        "text": "حتماء، صمت تام ثانية واحدة، ثم الدبابة ترد بقذيفة من مسافة ق"
+      }, {
+        "text": "ريبة.\"*\n  - الخادم **لا يرى أي كود محرك** — يُحقن في `system"
+      }, {
+        "text": "Instruction` ملف **`RAKAN-MIRROR` المولَّد آلياً** فقط (الأوصاف النص"
+      }, {
+        "text": "ية + قواعد DSL + مثال ذهبي + `Structured Output JSON Schema`).\n  - يعود الـ JSON، يد"
+      }, {
+        "text": "خل تلقائياً في `CapabilitiesRegistry`، إن مرّ بسلام يُشغَّل المشهد فوراً في"
+      }, {
+        "text": " أقل من ثوانٍ!\n\n---\n\n### ٣) واجهة الهاتف الحقيقية داخل المعاينة (`100d"
+      }, {
+        "text": "vh` Mobile-First)\n\nلكي تختبر في AI Studio تجربة **تطبيق هاتف كامل الحجم وليس موقع"
+      }, {
+        "text": " سطح مكتب**:\n- عند فتح التطبيق على شاشة كبيرة (كمبيوتر أو نافذة AI Studio العريضة)، ي"
+      }, {
+        "text": "ظهر **إطار هاتف أنيق متمركزاً** (`aspect-[9/19.5]` أو `max-w"
+      }, {
+        "text": "-[430px] h-[100dvh]`) مع زر في الأعلى للتبديل بين"
+      }, {
+        "text": " «معاينة إطار الهاتف» و«ملء الشاشة». وعلى الهاتف الفعلي يملأ الشاشة بالكامل"
+      }, {
+        "text": " `100dvh` مع احترام `env(safe-area-inset-*)`.\n- **ش"
+      }, {
+        "text": "ريط تنقل سفلي بـ 5 تبويبات لمسية كبيرة:**\n  1. **الفيلم ("
+      }, {
+        "text": "`Stage`):** الشاشة السينمائية `16:9` + زر تدوير لملء الشاشة أ"
+      }, {
+        "text": "فقياً + شريط السحب الزمني + وضع التحرير اللمسي + فلاتر الألوان (غروب /"
+      }, {
+        "text": " تيل / نوار / عسكري) + زر تصدير فيديو متزامن.\n  2. **المخرج AI"
+      }, {
+        "text": " (`Director`):** كتابة فكرة المشهد → توليد سيناريو متكامل عبر `RAKAN-MIRROR"
+      }, {
+        "text": "` + لوحة فحص الجودة الإخراجية (درجة من 100 + إصلاح تلقائي بضغطة)."
+      }, {
+        "text": "\n  3. **السيناريو (`Code`):** كود `.rakan.json` + خط ز"
+      }, {
+        "text": "مني مصغّر للمسارات + أخطاء المدقق الفورية + استيراد/تصدير."
+      }, {
+        "text": "\n  4. **المكتبة (`Assets`):** كل الأصول مصنفة (شخصيات، آليات، بيئات، ك"
+      }, {
+        "text": "اميرات، مؤثرات، أصوات)، مع **معاينة صوتية حية**، وزر **"
+      }, {
+        "text": "«أضف أصلاً جديداً وفق المهارة الأم»** (تضيف أصلًا فيتشغ"
+      }, {
+        "text": "ّل فحص الأسلوب + `manifest` + `description.md` + تحديث `RAKAN-MIRROR` آ"
+      }, {
+        "text": "لياً!).\n  5. **الحوكمة (`Ledger`):** سجل البصمات المقدس (`LG-XXXX`)"
+      }, {
+        "text": " لا يُحذف منه شيء + قائمة المهارات + مشاريع الأفلام المحفوظة + حالة بوابات المراجعة ال"
+      }, {
+        "text": "ـ 8.\n\n---\n\n### ٤) اختبار القبول الذي ستحكم به عليّ عندما يُبنى هذا"
+      }, {
+        "text": " التطبيق\n\nقبل أن ننتقل من الويب إلى بناء التطبيق الأصلي للأندرويد، هذه 6 اختبارات عملية ستنف"
+      }, {
+        "text": "ذها بنفسك في معاينة AI Studio لترى مدى نجاح التصميم:\n\n1. **اختبار الفوهة:** حر"
+      }, {
+        "text": "ّك الدبابة، ثم أطلق القذيفة — هل خرج الوميض والقذيفة من طرف السبط"
+      }, {
+        "text": "انة المتحرك فعلاً أم من منتصف الشاشة؟\n2. **اختبار الـ 0ms صوت"
+      }, {
+        "text": ":** أوقف الموسيقى وشغّل لحظة الانفجار بالعرض البطيء (`0.5x`) — هل يبدأ صوت الإ"
+      }, {
+        "text": "طلاق والانفجار متطابقاً مع وميض الإطار نفسه؟\n3. **اختبار الك"
+      }, {
+        "text": "ود الواحد والمخرج AI:** اطلب مشهداً درامياً جديداً باللغة العربية فقط — هل التزم الوكيل بال"
+      }, {
+        "text": "معرفات المسجلة فقط؟ هل مرّ من المدقق؟ وهل تحرّك المشهد مع"
+      }, {
+        "text": " صمت مقصود قبل الحوار؟\n4. **اختبار التحرير اللمسي:** اسحب شخصية بإ"
+      }, {
+        "text": "صبعك أثناء التوقيت `4s` إلى `8s` — هل تغيرت إحداثياتها في تب"
+      }, {
+        "text": "ويب الكود وعاد التشغيل يتبع مسارك الجديد؟\n5. **اختبار التوسعة بلا كسر:** أضف شخصية"
+      }, {
+        "text": " أو مؤثراً من تبويب المكتبة — هل ظهر وصفه فوراً في `RAKAN-MIRROR` لل"
+      }, {
+        "text": "وكيل دون أن تنكسر المشاهد الذهبية السابقة، وسُجلت بصمة في `Ledger`؟\n6. **اختبار"
+      }, {
+        "text": " التصدير:** صدّر المشهد إلى فيديو وشغّله — هل خرجت الصورة مع الصوت متزامنة و"
+      }, {
+        "text": "بدون HUD التصحيح؟\n\n---\n\n### ٥) كيف ننفّذ هذا المخطط الآن داخل Google AI Studio"
+      }, {
+        "text": "؟\n\nإذا كان هذا المخطط يطابق رؤيتك ويقنعك هندسياً، يمكنك استخدام **"
+      }, {
+        "text": "الموجّه الجاهز** أدناه مباشرة داخل **وضع البناء (`Build` ← `Web`)** في Google AI Studio"
+      }, {
+        "text": "، وسيبدأ في توليد الملفات وتشغيل المعاينة الحيّة أمامك فوراً؛ أو أ"
+      }, {
+        "text": "خبرني ما الذي تريد تعديله/إضافته في المخطط قبل التوليد:\n\n```markdown\nابن"
+      }, {
+        "text": "ِ تطبيق الويب \"RAKAN WS — استوديو الإخراج السينمائي البرمجي\" من الصفر وفق المعمارية التالية"
+      }, {
+        "text": " بالكامل، وبتصميم Mobile-First (واجهة هاتف كاملة 100dvh داخل إطار هاتف متمركز على الش"
+      }, {
+        "text": "اشات الكبيرة مع دعم التوسع لملء الشاشة، وباللغة العربية RTL):\n\n1. افصل الك"
+      }, {
+        "text": "ود بصرامة إلى 4 طبقات:\n   - engine/: MasterClock (ساعة واحدة تقودها AudioContext)،"
+      }, {
+        "text": " SequenceCompiler (يدعم sequence بـ after/delay وtracks المطلقة)، CapabilitiesRegistry (قائمة سماح صارمة ومدقق أ"
+      }, {
+        "text": "خطاء عربي قبل التشغيل)، GpuStage (WebGL2 أو PixiJS v8 بـ 6 طبقات Parallax"
+      }, {
+        "text": " + إضاءة انفجار ديناميكية + Shader موجة صدمة)، ProceduralSkeleton (هيكل 7 أجزاء يت"
+      }, {
+        "text": "أثر بموجة الصدمة فيزيائياً)، SocketVfxEngine (إطلاق المقذوفات و"
+      }, {
+        "text": "وميض الفوهة من عقدة socket.muzzle_main الحقيقية)، PrebakedAudioGraph (خب"
+      }, {
+        "text": "ز وفك تشفير AudioBuffers مسبقاً في OfflineAudioContext + Convolution Reverb + قنوات Music/SFX/Dialogue"
+      }, {
+        "text": "/Ambience + Ducking في فترات الصمت)، TouchToAst (سحب الممثلين والآليات على المس"
+      }, {
+        "text": "رح وتحويل الحركة إلى مفاتيح .rakan.json)، DeterministicExporter (تصدير فيديو WebM متزامن مع"
+      }, {
+        "text": " مسار الصوت بدون HUD).\n   - libraries/: أصول أولية كاملة بـ manifest.json + description.md لكل"
+      }, {
+        "text": " من:\n     * cast.zaid_v1, cast.civilian_amira_v1\n     * veh.t7"
+      }, {
+        "text": "2_desert (مع socket.muzzle_main وبرج وسبطانة مرتدة), veh.technical_pickup_"
+      }, {
+        "text": "v1 (مع socket.muzzle_mg)\n     * env.city.ruins_dusk,"
+      }, {
+        "text": " env.desert.road_noon (6 طبقات عمق لكل منهما)\n     * cam.establishing_wide, cam.low"
+      }, {
+        "text": "_tracking, cam.push_in_slow, cam.handheld_combat, cam.orbit_reveal, cam.wh"
+      }, {
+        "text": "ip_pan, cam.dolly_zoom\n     * vfx.explosion_layered_md, vfx"
+      }, {
+        "text": ".muzzle_flash_heavy, vfx.muzzle_flash_light, vfx.shell_ap"
+      }, {
+        "text": ", vfx.missile_launch_atgm, vfx.dust_ambient, vfx.heat_haze\n     * mus."
+      }, {
+        "text": "tension_bed_low, mus.war_theme_brass, amb.city_wind_low, amb.desert_heat_wind, s"
+      }, {
+        "text": "fx.cannon_fire_close, sfx.explosion_mid_distance, sfx.debris_fall"
+      }, {
+        "text": ", sfx.hmg_burst_close\n   - mirror/: مولّد آلي لـ RAKAN-MIRROR"
+      }, {
+        "text": " يبني دليل المخرج والأوصاف النصية فقط من libraries/ دون أي كود من engine/.\n   - governance/: س"
+      }, {
+        "text": "جل البصمات المقدس Ledger (يحفظ في IndexedDB/localStorage بلا حذف) + المهارة الأم CREATE_A_SKILL"
+      }, {
+        "text": " + 8 بوابات مراجعة عند إضافة أصل جديد.\n\n2. أضف مسار خادم Node.js (/"
+      }, {
+        "text": "api/direct-ai) يستخدم @google/genai على الخادم فقط (مع قراءة GEMINI_API_KEY من البيئة"
+      }, {
+        "text": ") حيث يحصل النموذج في systemInstruction على RAKAN-MIRROR فقط ويُخرج سيناريو .rakan.json"
+      }, {
+        "text": " مضبوطاً بالـ schema، مع خيار احتياطي محلي فوري عند عدم توفر المفتاح.\n\n3. اج"
+      }, {
+        "text": "عل التطبيق يفتح مباشرة على الشاشة الرئيسية للاستوديو مع المثال الذهبي scn.aleppo.001 جاهزاً للتش"
+      }, {
+        "text": "غيل، وشريط تنقل سفلي من 5 تبويبات: (الفيلم | المخرج AI | السيناريو |"
+      }, {
+        "text": " المكتبة | السجل والأفلام).\n\n4. بعد اكتمال البناء، تأكد من عدم وجود أي"
+      }, {
+        "text": " أخطاء TypeScript أو تشغيل، وأن كل أزرار التشغيل والتصدير والتحرير اللمسي وتوليد المش"
+      }, {
+        "text": "هد تعمل بسلاسة في المعاينة.\n```\n\n\u003e **تذكير هام للمرحلة التالية"
+      }, {
+        "text": ":** بمجرد أن تتحقق بنفسك من جودة المحرك والـ DSL والمستودع الموازي هنا في المعا"
+      }, {
+        "text": "ينة، يمكنك في Google AI Studio نفسه التبديل إلى **وضع Android (`Kotlin + Jetpack Compose`)**"
+      }, {
+        "text": " أو استكمال مستودع **Godot 4.3+** الذي أس"
+      }, {
+        "text": "سته، ونقل نفس العقد (`.rakan.json` + `RAKAN-MIRROR` + `CapabilitiesRegistry`) إليه"
+      }, {
+        "text": " بالكامل."
+      }, {
+        "text": "",
+        "thoughtSignature": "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"
+      }],
+      "createTime": "2026-12-05T23:44:43.399Z"
+    }],
+    "pendingInputs": [{
+      "text": "",
+      "role": "user"
+    }]
+  }
+}
