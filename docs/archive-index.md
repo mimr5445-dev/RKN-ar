@@ -52,16 +52,16 @@
 
 ## سلامة ZIP
 
-اختُبرت ملفات ZIP الـ64 بواسطة قراءة CRC لجميع الأعضاء. أخفق الاختبار في أربعة مسارات (ثلاث مجموعات بايتات متميزة):
+أُعيد فحص أرشيفات ZIP الـ64؛ أصبحت جميعها تجتاز اختبار CRC لكل عضو. كانت ملفات Prisma3D الأربعة المتأثرة تتشارك ثلاث بصمات أولية. أظهرت مطابقة تنزيلات Drive أن البايتات المنزلة تطابق الملفات المحلية المتضررة تمامًا، لذلك لم يُعتمد اسم الملف وحده ولا استُخدمت نسخة خارجية غير متحققة. في كل نسخة كان بايت التوقيع الأول `0x60` بدل `0x50` (`P`) في توقيع ZIP المحلي `PK\x03\x04`. استُعيد حرف التوقيع فقط؛ لم تتغير بيانات الأعضاء، واجتاز كل أرشيف اختبار CRC بعد التصحيح.
 
-| المسار | SHA-256 | العضو الذي أخفق |
-| --- | --- | --- |
-| `تطبيقات/Created with Prisma3D - 3D Tools for Mobile.zip` | `54591082ea955b2905ec323ce1c3f16be8af3232529fab5d4abcd8db7647c6d2` | `075354a0dea04cccbc4471f4af7a5d08/.meta` |
-| `ملفات/Created with Prisma3D - 3D Tools for Mobile - 2.zip` | `54591082ea955b2905ec323ce1c3f16be8af3232529fab5d4abcd8db7647c6d2` | `075354a0dea04cccbc4471f4af7a5d08/.meta` |
-| `نماذج/Created with Prisma3D - 3D Tools for Mobile - 1.zip` | `bf0437e67f9ab1e5cdd7a8eb9611de5a19beb43c4f5e1940df89e0fd5f067717` | `6542a595092543dc9e2f35a18ad9c011/.meta` |
-| `نماذج/Created with Prisma3D - 3D Tools for Mobile - 2.zip` | `9ef4c2beb26bdbed472aeecb04d10affb523ae1d919ccf66803b3ad059cd00c6` | `6542a595092543dc9e2f35a18ad9c011/.meta` |
+| المسار | SHA-256 بعد الإصلاح | الأعضاء | التحقق |
+| --- | --- | ---: | --- |
+| `تطبيقات/Created with Prisma3D - 3D Tools for Mobile.zip` | `175bf2f7bc091c4cd842f2b02711e5cc9009079f1466987b5e0a5dd65aa1024b` | 4 | CRC سليم |
+| `ملفات/Created with Prisma3D - 3D Tools for Mobile - 2.zip` | `175bf2f7bc091c4cd842f2b02711e5cc9009079f1466987b5e0a5dd65aa1024b` | 4 | CRC سليم |
+| `نماذج/Created with Prisma3D - 3D Tools for Mobile - 1.zip` | `7861498aa88a673650d253de5c3e292f87a09204a4946fe27d11205a0c943a3c` | 7 | CRC سليم |
+| `نماذج/Created with Prisma3D - 3D Tools for Mobile - 2.zip` | `36ed2b9f9c0d0e95063b696ff443c2afb39c1d921de048aa9115445881493ee8` | 6 | CRC سليم |
 
-أُعيد تنزيل نسخة من المجموعة الأولى مباشرةً من Drive وظهر فشل CRC في العضو نفسه؛ هذا يؤكد أن نسخة Drive المتاحة تحمل المشكلة، لكنه لا يحدد أصل التلف. لم تُحذف الملفات أو تُستبدل. ملفات Prisma3D التي اتضح أنها GLTF محفوظة بامتداد `.gltf`.
+تسجل [`archive-manifest.tsv`](archive-manifest.tsv) البصمات الجديدة. ملفات Prisma3D التي اتضح أنها GLTF محفوظة بامتداد `.gltf`.
 
 ## فحص الأسرار وحدوده
 
