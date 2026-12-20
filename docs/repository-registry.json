@@ -1,48 +1,48 @@
 {
-  "schema_version": "1.0",
   "repositories": [
     {
-      "name": "RKN-ar",
-      "github_url": "https://github.com/mimr5445-dev/RKN-ar",
+      "agent_guide": "AGENTS.md",
+      "catalog": "docs/repository-catalog.json",
       "default_branch": "main",
-      "owner": "mimr5445-dev",
+      "github_url": "https://github.com/mimr5445-dev/RKN-ar",
+      "index": "docs/knowledge-index.json",
+      "latest_indexed_commit": "067a02244d086b7928ebf18fd2c6b9533897dedf",
       "local_checkout": "..",
+      "name": "RKN-ar",
+      "owner": "mimr5445-dev",
       "purpose": "أرشيف راكان ومصدر معرفة موحّد للبحث والاسترجاع، مع الحفاظ على الملفات الأصلية ومحاسبة Git.",
       "sections": [
         {
-          "path": "archive/أرشيف-راكان/الوارد/",
+          "description": "محتوى Drive المنقول وأقسامه الأصلية.",
           "kind": "source_archive",
-          "description": "محتوى Drive المنقول وأقسامه الأصلية."
+          "path": "archive/أرشيف-راكان/الوارد/"
         },
         {
-          "path": "archive/أرشيف_راكان_المعرفي/",
+          "description": "شجرة التصنيفات الداخلية وعلامات المجلدات.",
           "kind": "knowledge_tree",
-          "description": "شجرة التصنيفات الداخلية وعلامات المجلدات."
+          "path": "archive/أرشيف_راكان_المعرفي/"
         },
         {
-          "path": "docs/",
+          "description": "الفهرس، manifest، سجل المستودعات وبروتوكول المراجعة.",
           "kind": "documentation_and_indexes",
-          "description": "الفهرس، manifest، سجل المستودعات وبروتوكول المراجعة."
+          "path": "docs/"
         },
         {
-          "path": "tools/",
+          "description": "أدوات Python القياسية للفهرسة والتحديث والمراجعة.",
           "kind": "tooling",
-          "description": "أدوات Python القياسية للفهرسة والتحديث والمراجعة."
+          "path": "tools/"
         }
-      ],
-      "latest_indexed_commit": "ee9c2803cae3f60d2b4431cd15f55a54a4782d90",
-      "agent_guide": "AGENTS.md",
-      "catalog": "docs/repository-catalog.json",
-      "index": "docs/knowledge-index.json"
+      ]
     }
   ],
   "rules": {
-    "provenance": "كل نتيجة عبر مستودعات متعددة يجب أن تحتفظ باسم المستودع ومساره وبصمة Git أو commit ومصدره.",
-    "cross_repository_links": "اربط المشاريع والمهارات والوثائق بالمسارات وروابط GitHub، ولا تنسخ المحتوى داخل مستودع آخر بدون provenance واضح.",
     "add_repository": "أضف سجلًا جديدًا فقط بعد توفر GitHub URL والفرع الافتراضي والغرض والأقسام والمسارات ومسار Checkout محلي حقيقي؛ لا تفترض أسماء مستودعات مستقبلية.",
-    "local_checkout": "local_checkout مسار إلى نسخة Git محلية، ويرجع المسار النسبي إلى مجلد ملف السجل. index مسار داخل ذلك المستودع لفهرسه المستقل.",
     "content_preservation": "السجل لا يستبدل الملفات الأصلية ولا يغيرها أو يعيد تسميتها.",
+    "cross_repository_links": "اربط المشاريع والمهارات والوثائق بالمسارات وروابط GitHub، ولا تنسخ المحتوى داخل مستودع آخر بدون provenance واضح.",
     "index_pointer": "latest_indexed_commit يشير إلى آخر لقطة تمت فهرستها فعليًا؛ عند تحديث الفهرس حدّثه مع snapshot.commit في الفهرس المستقل لذلك المستودع.",
+    "local_checkout": "local_checkout مسار إلى نسخة Git محلية، ويرجع المسار النسبي إلى مجلد ملف السجل. index مسار داخل ذلك المستودع لفهرسه المستقل.",
+    "provenance": "كل نتيجة عبر مستودعات متعددة يجب أن تحتفظ باسم المستودع ومساره وبصمة Git أو commit ومصدره.",
     "query": "استخدم python3 -m tools.repository_registry query للنتيجة عبر عدة فهارس، مع repository وproject وtopic حسب الحاجة؛ تحتفظ كل نتيجة باسم المستودع ورابطه وبصمة blob."
-  }
+  },
+  "schema_version": "1.0"
 }
