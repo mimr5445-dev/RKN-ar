@@ -1,0 +1,28 @@
+name: Knowledge tools
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out full history for incremental verification
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run tool tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Verify the saved Git catalog
+        run: python3 -m tools.repository_catalog verify
+      - name: Verify archive manifest and ZIP CRC
+        run: python3 -m tools.archive_verification --output /tmp/rkn-archive-verification.json
+      - name: Verify independent registry indexes
+        run: python3 -m tools.repository_registry validate --check-indexes
+      - name: Exercise incremental index update without changing the workspace
+        run: python3 -m tools.knowledge_index update --output /tmp/rkn-knowledge-index.json
