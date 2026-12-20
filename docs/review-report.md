@@ -72,8 +72,11 @@ Generated catalog/index outputs are excluded from their own source scope; snapsh
 ## Linear وGitHub
 
 - المهام المستهدفة: MIM-145، MIM-146، MIM-147، MIM-149، MIM-150، MIM-151؛ لم يُعدّل MIM-148 (Done).
-- رابط PR سيتم إضافته بعد فتحه؛ لا تعتبر المهمة مكتملة قبل دليل قبول ونتيجة تحقق قابلة للتكرار.
+- PR #4: https://github.com/mimr5445-dev/RKN-ar/pull/4
+- commit metadata: `64e5b56131503aa290a70b8cd1c13fee0ffe5ea7`.
+- GitHub Actions `Knowledge tools`: **pass** — [run](https://github.com/mimr5445-dev/RKN-ar/actions/runs/50693179352).
+- لا تعتبر المهمة مكتملة قبل مراجعة PR ودليل قبول ونتيجة تحقق قابلة للتكرار.
 
 ## الخطوة التالية
 
-- فتح PR للمراجعة، ثم تحديث Linear بالنتائج ورابط PR قبل أي إغلاق.
+- مراجعة PR #4 وCI، ثم تحديث Linear بالنتائج ورابط PR قبل أي إغلاق.
