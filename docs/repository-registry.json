@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "repositories": [
+    {
+      "name": "RKN-ar",
+      "github_url": "https://github.com/mimr5445-dev/RKN-ar",
+      "default_branch": "main",
+      "owner": "mimr5445-dev",
+      "local_checkout": "..",
+      "purpose": "أرشيف راكان ومصدر معرفة موحّد للبحث والاسترجاع، مع الحفاظ على الملفات الأصلية ومحاسبة Git.",
+      "sections": [
+        {
+          "path": "archive/أرشيف-راكان/الوارد/",
+          "kind": "source_archive",
+          "description": "محتوى Drive المنقول وأقسامه الأصلية."
+        },
+        {
+          "path": "archive/أرشيف_راكان_المعرفي/",
+          "kind": "knowledge_tree",
+          "description": "شجرة التصنيفات الداخلية وعلامات المجلدات."
+        },
+        {
+          "path": "docs/",
+          "kind": "documentation_and_indexes",
+          "description": "الفهرس، manifest، سجل المستودعات وبروتوكول المراجعة."
+        },
+        {
+          "path": "tools/",
+          "kind": "tooling",
+          "description": "أدوات Python القياسية للفهرسة والتحديث والمراجعة."
+        }
+      ],
+      "latest_indexed_commit": "ee9c2803cae3f60d2b4431cd15f55a54a4782d90",
+      "agent_guide": "AGENTS.md",
+      "catalog": "docs/repository-catalog.json",
+      "index": "docs/knowledge-index.json"
+    }
+  ],
+  "rules": {
+    "provenance": "كل نتيجة عبر مستودعات متعددة يجب أن تحتفظ باسم المستودع ومساره وبصمة Git أو commit ومصدره.",
+    "cross_repository_links": "اربط المشاريع والمهارات والوثائق بالمسارات وروابط GitHub، ولا تنسخ المحتوى داخل مستودع آخر بدون provenance واضح.",
+    "add_repository": "أضف سجلًا جديدًا فقط بعد توفر GitHub URL والفرع الافتراضي والغرض والأقسام والمسارات ومسار Checkout محلي حقيقي؛ لا تفترض أسماء مستودعات مستقبلية.",
+    "local_checkout": "local_checkout مسار إلى نسخة Git محلية، ويرجع المسار النسبي إلى مجلد ملف السجل. index مسار داخل ذلك المستودع لفهرسه المستقل.",
+    "content_preservation": "السجل لا يستبدل الملفات الأصلية ولا يغيرها أو يعيد تسميتها.",
+    "index_pointer": "latest_indexed_commit يشير إلى آخر لقطة تمت فهرستها فعليًا؛ عند تحديث الفهرس حدّثه مع snapshot.commit في الفهرس المستقل لذلك المستودع.",
+    "query": "استخدم python3 -m tools.repository_registry query للنتيجة عبر عدة فهارس، مع repository وproject وtopic حسب الحاجة؛ تحتفظ كل نتيجة باسم المستودع ورابطه وبصمة blob."
+  }
+}
